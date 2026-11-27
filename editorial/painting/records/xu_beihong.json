@@ -1,0 +1,35 @@
+{
+  "id": "xu_beihong",
+  "name": "Сюй Бэйхун",
+  "latin": "Xu Beihong",
+  "life": "1895–1953",
+  "tag": "Китай · историческая живопись и реализм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Сюй Бэйхун (1895–1953). Китай · историческая живопись и реализм."
+    ],
+    "technique": [
+      "В опорной работе «Тянь Хэн и его пятьсот сподвижников» (1928–1930) использованы материалы: холст, масло."
+    ],
+    "innovation": "Сюй Бэйхун строит сцену прощания на неравновесии между одной яркой фигурой и массой людей, по-разному реагирующих на её решение.",
+    "caution": "CAFA Art Museum подготовил разбор картины; место хранения указано по Smarthistory. Сюжет из истории Китая, но сама картина написана в XX веке.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Мемориальный музей Сюй Бэйхуна, Пекин",
+      "url": "https://smarthistory.org/xu-beihong-tian-heng-and-his-five-hundred-followers/"
+    },
+    {
+      "title": "Разбор произведения: CAFA Art Museum",
+      "url": "https://artsandculture.google.com/story/the-story-of-tian-heng-and-his-five-hundred-followers-cafam/kgXxXy269TwKKQ?hl=en"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

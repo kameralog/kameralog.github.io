@@ -1,5 +1,40 @@
 [
   {
+    "id": "vaclav_radimsky",
+    "name": "Вацлав Радимский",
+    "path": "records/vaclav_radimsky.json"
+  },
+  {
+    "id": "venny_soldan_brofeldt",
+    "name": "Венни Сольдан-Бруфельдт",
+    "path": "records/venny_soldan_brofeldt.json"
+  },
+  {
+    "id": "werner_holmberg",
+    "name": "Вернер Хольмберг",
+    "path": "records/werner_holmberg.json"
+  },
+  {
+    "id": "viviano_codazzi",
+    "name": "Вивиано Кодацци",
+    "path": "records/viviano_codazzi.json"
+  },
+  {
+    "id": "viggo_johansen",
+    "name": "Вигго Йохансен",
+    "path": "records/viggo_johansen.json"
+  },
+  {
+    "id": "victor_westerholm",
+    "name": "Виктор Вестерхольм",
+    "path": "records/victor_westerholm.json"
+  },
+  {
+    "id": "viktor_madarasz",
+    "name": "Виктор Мадарас",
+    "path": "records/viktor_madarasz.json"
+  },
+  {
     "id": "willem_van_de_velde_the_younger",
     "name": "Виллем ван де Велде Младший",
     "path": "records/willem_van_de_velde_the_younger.json"
@@ -100,6 +135,11 @@
     "path": "records/vittore_carpaccio.json"
   },
   {
+    "id": "wladyslaw_strzeminski",
+    "name": "Владислав Стржеминский",
+    "path": "records/wladyslaw_strzeminski.json"
+  },
+  {
     "id": "vojtech_hynais",
     "name": "Войтех Гинайc",
     "path": "records/vojtech_hynais.json"
@@ -118,6 +158,16 @@
     "id": "vaino_kunnas",
     "name": "Вяйнё Куннас",
     "path": "records/vaino_kunnas.json"
+  },
+  {
+    "id": "gabriele_munter",
+    "name": "Габриэле Мюнтер",
+    "path": "records/gabriele_munter.json"
+  },
+  {
+    "id": "gaganendranath_tagore",
+    "name": "Гаганендранатх Тагор",
+    "path": "records/gaganendranath_tagore.json"
   },
   {
     "id": "hans_baldung",
@@ -300,6 +350,11 @@
     "path": "records/grace_joel.json"
   },
   {
+    "id": "grace_cossington_smith",
+    "name": "Грейс Коссингтон Смит",
+    "path": "records/grace_cossington_smith.json"
+  },
+  {
     "id": "ghulam_ali_khan",
     "name": "Гулам Али Хан",
     "path": "records/ghulam_ali_khan.json"
@@ -443,60 +498,5 @@
     "id": "jane_price",
     "name": "Джейн Прайс",
     "path": "records/jane_price.json"
-  },
-  {
-    "id": "jane_sutherland",
-    "name": "Джейн Сазерленд",
-    "path": "records/jane_sutherland.json"
-  },
-  {
-    "id": "pollock",
-    "name": "Джексон Поллок",
-    "path": "records/pollock.json"
-  },
-  {
-    "id": "jenny_montigny",
-    "name": "Дженни Монтиньи",
-    "path": "records/jenny_montigny.json"
-  },
-  {
-    "id": "jennie_augusta_brownscombe",
-    "name": "Дженни Огаста Браунскомб",
-    "path": "records/jennie_augusta_brownscombe.json"
-  },
-  {
-    "id": "gentile_bellini",
-    "name": "Джентиле Беллини",
-    "path": "records/gentile_bellini.json"
-  },
-  {
-    "id": "gentile_da_fabriano",
-    "name": "Джентиле да Фабриано",
-    "path": "records/gentile_da_fabriano.json"
-  },
-  {
-    "id": "jessica_hayllar",
-    "name": "Джессика Хейллар",
-    "path": "records/jessica_hayllar.json"
-  },
-  {
-    "id": "girolamo_romanino",
-    "name": "Джироламо Романино",
-    "path": "records/girolamo_romanino.json"
-  },
-  {
-    "id": "gioacchino_assereto",
-    "name": "Джоаккино Ассерето",
-    "path": "records/gioacchino_assereto.json"
-  },
-  {
-    "id": "joan_carlile",
-    "name": "Джоан Карлайл",
-    "path": "records/joan_carlile.json"
-  },
-  {
-    "id": "joanna_mary_wells",
-    "name": "Джоанна Мэри Уэллс",
-    "path": "records/joanna_mary_wells.json"
   }
 ]

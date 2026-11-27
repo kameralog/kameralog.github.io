@@ -1,0 +1,31 @@
+{
+  "id": "gaganendranath_tagore",
+  "name": "Гаганендранатх Тагор",
+  "latin": "Gaganendranath Tagore",
+  "life": "1867–1938",
+  "tag": "Индия · модернизм и кубистические эксперименты",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Гаганендранатх Тагор (1867–1938). Индия · модернизм и кубистические эксперименты."
+    ],
+    "technique": [
+      "В опорной работе «Встреча на лестнице» (1920–1925) использованы материалы: бумага, акварель."
+    ],
+    "innovation": "Проследи, как тёмные и светлые плоскости сначала строят воображаемую лестницу, а затем скрывают её границы.",
+    "caution": "1920–1925 — диапазон, указанный в опубликованной карточке NGMA.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): National Gallery of Modern Art, New Delhi",
+      "url": "https://artsandculture.google.com/asset/meeting-at-the-staircase-gaganendranath-tagore/WwHDpXH3H7YbWQ?hl=en"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

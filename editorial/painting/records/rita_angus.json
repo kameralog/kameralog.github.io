@@ -1,0 +1,31 @@
+{
+  "id": "rita_angus",
+  "name": "Рита Ангус",
+  "latin": "Rita Angus",
+  "life": "1908–1970",
+  "tag": "Новая Зеландия · межвоенная пейзажная живопись",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Рита Ангус (1908–1970). Новая Зеландия · межвоенная пейзажная живопись."
+    ],
+    "technique": [
+      "В опорной работе «Касс» (1936) использованы материалы: масло на холсте, укреплённом на доске."
+    ],
+    "innovation": "Ангус уравновешивает небольшую станцию и крупные формы рельефа ясным светом и чётко разделёнными цветовыми плоскостями.",
+    "caution": "Cass здесь название станции и местности, а не имя модели. Выбран предмет 69/74.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Christchurch Art Gallery Te Puna o Waiwhetū",
+      "url": "https://christchurchartgallery.org.nz/collection/69-74/rita-angus/cass"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

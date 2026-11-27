@@ -1,5 +1,35 @@
 [
   {
+    "id": "henri_rousseau",
+    "name": "Анри Руссо",
+    "path": "records/henri_rousseau.json"
+  },
+  {
+    "id": "henri_edmond_cross",
+    "name": "Анри Эдмон Кросс",
+    "path": "records/henri_edmond_cross.json"
+  },
+  {
+    "id": "henriette_browne",
+    "name": "Анриетта Браун",
+    "path": "records/henriette_browne.json"
+  },
+  {
+    "id": "ans_van_den_berg",
+    "name": "Анс ван ден Берг",
+    "path": "records/ans_van_den_berg.json"
+  },
+  {
+    "id": "anshelm_schultzberg",
+    "name": "Ансхельм Шульцберг",
+    "path": "records/anshelm_schultzberg.json"
+  },
+  {
+    "id": "antanas_zmuidzinavicius",
+    "name": "Антанас Жмуйдзинавичюс",
+    "path": "records/antanas_zmuidzinavicius.json"
+  },
+  {
     "id": "anton_domenico_gabbiani",
     "name": "Антон Доменико Габбиани",
     "path": "records/anton_domenico_gabbiani.json"
@@ -450,6 +480,11 @@
     "path": "records/wang_hui.json"
   },
   {
+    "id": "vanessa_bell",
+    "name": "Ванесса Белл",
+    "path": "records/vanessa_bell.json"
+  },
+  {
     "id": "vasily_kandinsky",
     "name": "Василий Кандинский",
     "path": "records/vasily_kandinsky.json"
@@ -463,40 +498,5 @@
     "id": "vaclav_brozik",
     "name": "Вацлав Брожик",
     "path": "records/vaclav_brozik.json"
-  },
-  {
-    "id": "vaclav_radimsky",
-    "name": "Вацлав Радимский",
-    "path": "records/vaclav_radimsky.json"
-  },
-  {
-    "id": "venny_soldan_brofeldt",
-    "name": "Венни Сольдан-Бруфельдт",
-    "path": "records/venny_soldan_brofeldt.json"
-  },
-  {
-    "id": "werner_holmberg",
-    "name": "Вернер Хольмберг",
-    "path": "records/werner_holmberg.json"
-  },
-  {
-    "id": "viviano_codazzi",
-    "name": "Вивиано Кодацци",
-    "path": "records/viviano_codazzi.json"
-  },
-  {
-    "id": "viggo_johansen",
-    "name": "Вигго Йохансен",
-    "path": "records/viggo_johansen.json"
-  },
-  {
-    "id": "victor_westerholm",
-    "name": "Виктор Вестерхольм",
-    "path": "records/victor_westerholm.json"
-  },
-  {
-    "id": "viktor_madarasz",
-    "name": "Виктор Мадарас",
-    "path": "records/viktor_madarasz.json"
   }
 ]

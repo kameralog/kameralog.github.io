@@ -1,0 +1,35 @@
+{
+  "id": "fujishima_takeji",
+  "name": "Фудзисима Такэдзи",
+  "latin": "Fujishima Takeji",
+  "life": "1867–1943",
+  "tag": "Япония · живопись ёга",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Фудзисима Такэдзи (1867–1943). Япония · живопись ёга."
+    ],
+    "technique": [
+      "В опорной работе «Чёрный веер» (1908–1909) использованы материалы: холст, масло."
+    ],
+    "innovation": "В портрете Фудзисимы тонкая цветовая моделировка лица соседствует с более широкими мазками веера и вуали.",
+    "caution": "Artizon датирует картину диапазоном 1908–1909 годов и относит её к европейскому периоду Фудзисимы.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Artizon Museum",
+      "url": "https://www.artizon.museum/en/collection/search/detail/22702"
+    },
+    {
+      "title": "Биография: Artizon Museum",
+      "url": "https://www.artizon.museum/en/exhibition/detail/627"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

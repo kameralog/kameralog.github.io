@@ -1,0 +1,31 @@
+{
+  "id": "chaim_soutine",
+  "name": "Хаим Сутин",
+  "latin": "Chaïm Soutine",
+  "life": "1893–1943",
+  "tag": "Франция · Парижская школа",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Хаим Сутин (1893–1943). Франция · Парижская школа."
+    ],
+    "technique": [
+      "В опорной работе «Говяжья туша» (ок. 1925) использованы материалы: холст, масло."
+    ],
+    "innovation": "Посмотри, как красные и синие участки определяют вес и объём формы без ровного контура.",
+    "caution": "Сутин писал этот мотив несколько раз. Выбран предмет RCA1939:13.2, а не одноимённый холст в другом музее.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Buffalo AKG Art Museum",
+      "url": "https://buffaloakg.org/artworks/rca1939132-carcass-beef"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

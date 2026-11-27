@@ -1,0 +1,35 @@
+{
+  "id": "mahmoud_said",
+  "name": "Махмуд Саид",
+  "latin": "Mahmoud Said",
+  "life": "1897–1964",
+  "tag": "Египет · египетский модернизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Махмуд Саид (1897–1964). Египет · египетский модернизм."
+    ],
+    "technique": [
+      "В опорной работе «Девушка в расписном платье» (1938) использованы материалы: холст, масло."
+    ],
+    "innovation": "Александрийский художник Махмуд Саид соединял упрощённые композиции с насыщенным цветом; здесь для разбора выбран портрет 1938 года.",
+    "caution": "Страница фонда не называет модель. Не следует выводить из названия её имя или биографию.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Barjeel Art Foundation",
+      "url": "https://www.barjeelartfoundation.org/collection/girl-in-a-painted-dress/"
+    },
+    {
+      "title": "Биография: Mathaf Encyclopedia",
+      "url": "https://www.encyclopedia.mathaf.org.qa/en/bios/Pages/Mahmoud-Said.aspx"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

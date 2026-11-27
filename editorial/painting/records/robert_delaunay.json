@@ -1,0 +1,31 @@
+{
+  "id": "robert_delaunay",
+  "name": "Робер Делоне",
+  "latin": "Robert Delaunay",
+  "life": "1885–1941",
+  "tag": "Франция · симультанизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Робер Делоне (1885–1941). Франция · симультанизм."
+    ],
+    "technique": [
+      "Опорная работа: «Окна, открытые одновременно: первая часть, третий мотив» (1912)."
+    ],
+    "innovation": "Проследи, где граница цветового поля ещё похожа на край окна и где перестаёт описывать предмет.",
+    "caution": "«Окна» — серия. Уточнение «первая часть, третий мотив» относится к конкретной работе Tate.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Tate",
+      "url": "https://www.tate.org.uk/art/artworks/delaunay-windows-open-simultaneously-first-part-third-motif-t00920"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

@@ -1,0 +1,35 @@
+{
+  "id": "uemura_shoen",
+  "name": "Уэмура Сёэн",
+  "latin": "Uemura Shōen",
+  "life": "1875–1949",
+  "tag": "Япония · нихонга",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Уэмура Сёэн (1875–1949). Япония · нихонга."
+    ],
+    "technique": [
+      "В опорной работе «Пламя» (1918) использованы материалы: краски по шёлку."
+    ],
+    "innovation": "Уэмура передаёт состояние героини изгибом силуэта и орнаментом ткани, а не отдельной сценой действия.",
+    "caution": "Изображён дух госпожи Рокудзё из «Повести о Гэндзи». Цифровая репродукция 2020 года в справочном источнике не является оригиналом 1918 года.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Токийский национальный музей",
+      "url": "https://www.tnm.jp/modules/r_collection/index.php?controller=dtl&colid=A11098&s=09&lang=en"
+    },
+    {
+      "title": "Паспорт оригинала A-11098: NICH",
+      "url": "https://cpcp.nich.go.jp/modules/r_db/index.php?controller=dtl&t=db_hukusei&id=25&lang=en"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

@@ -1,0 +1,39 @@
+{
+  "id": "hishida_shunso",
+  "name": "Хисида Сюнсо",
+  "latin": "Hishida Shunsō",
+  "life": "1874–1911",
+  "tag": "Япония · нихонга эпохи Мэйдзи",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Хисида Сюнсо (1874–1911). Япония · нихонга эпохи Мэйдзи."
+    ],
+    "technique": [
+      "В опорной работе «Махакашьяпа улыбается цветку лотоса» (1897) использованы материалы: краски по шёлку."
+    ],
+    "innovation": "Работа относится к раннему этапу Хисиды: её полезно сравнить с более поздними опытами художника, в которых контур отступает перед цветом и тоном.",
+    "caution": "На выставочной странице музея показан фрагмент. Эта карточка относится ко всей работе 1897 года, а не к отдельному этюду.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Токийский национальный музей",
+      "url": "https://www.tnm.jp/modules/r_exhibition/index.php?controller=item&id=4824"
+    },
+    {
+      "title": "Биография: Art Platform Japan",
+      "url": "https://artplatform.go.jp/artists/A1806"
+    },
+    {
+      "title": "Паспорт и изображение: USEUM",
+      "url": "https://useum.art/fr/hishida-shunso/misho"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

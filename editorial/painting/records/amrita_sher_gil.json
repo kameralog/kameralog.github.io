@@ -1,0 +1,31 @@
+{
+  "id": "amrita_sher_gil",
+  "name": "Амрита Шер-Гил",
+  "latin": "Amrita Sher-Gil",
+  "life": "1913–1941",
+  "tag": "Индия · модернизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Амрита Шер-Гил (1913–1941). Индия · модернизм."
+    ],
+    "technique": [
+      "В опорной работе «Три девушки» (1935) использованы материалы: холст, масло."
+    ],
+    "innovation": "Сопоставь позы, наклоны головы и направления взглядов трёх фигур: что объединяет их без общего действия?",
+    "caution": "Музей датирует вещь январём 1935 года, после возвращения художницы из Европы.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): National Gallery of Modern Art, New Delhi",
+      "url": "https://museumsofindia.gov.in/repository/record/ngma_del-ngma-00982-416"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

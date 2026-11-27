@@ -1,0 +1,35 @@
+{
+  "id": "chen_cheng_po",
+  "name": "Чэнь Чэнбо",
+  "latin": "Chen Cheng-po",
+  "life": "1895–1947",
+  "tag": "Тайвань · межвоенная пейзажная живопись",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Чэнь Чэнбо (1895–1947). Тайвань · межвоенная пейзажная живопись."
+    ],
+    "technique": [
+      "В опорной работе «Парк Цзяи» (1937) использованы материалы: масло."
+    ],
+    "innovation": "Чэнь Чэнбо меняет точку зрения между ближним берегом и дальним планом, связывая их кроной большого дерева.",
+    "caution": "Идентификатор музейного предмета 07700343. Пейзаж парка 1937 года не следует путать с ранним видом улицы Цзяи.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): National Taiwan Museum of Fine Arts",
+      "url": "https://ntmofa-collections.ntmofa.gov.tw/EN/GalData.aspx?RNO=MXMDM1MLMAMBMHMY&FROM=KH5JKWK7M95M0G5D"
+    },
+    {
+      "title": "Разбор произведения: National Taiwan Museum of Fine Arts",
+      "url": "https://artsandculture.google.com/asset/chiayi-park-benten-pond-chen-cheng-po/YgH5b2IM2trrMQ?hl=en"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

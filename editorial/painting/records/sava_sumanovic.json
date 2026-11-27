@@ -1,0 +1,35 @@
+{
+  "id": "sava_sumanovic",
+  "name": "Сава Шуманович",
+  "latin": "Sava Šumanović",
+  "life": "1896–1942",
+  "tag": "Сербия · межвоенный модернизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Сава Шуманович (1896–1942). Сербия · межвоенный модернизм."
+    ],
+    "technique": [
+      "В опорной работе «Пьяный корабль» (1927) использованы материалы: холст, масло."
+    ],
+    "innovation": "Шуманович строит морскую сцену на пересечении диагоналей фигур, судна и волн.",
+    "caution": "Картина 1927 года входит в собрание белградского Музея современного искусства.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Музей современного искусства, Белград",
+      "url": "https://msub.org.rs/selection/zbirka-slikarstva-od-1900-do-1945-godine-2/?lang=en"
+    },
+    {
+      "title": "Паспорт и изображение: The Eclectic Light Company",
+      "url": "https://eclecticlight.co/2020/12/11/in-serbian-country-the-paintings-of-sava-sumanovic/"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

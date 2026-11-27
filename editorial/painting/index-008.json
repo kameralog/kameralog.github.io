@@ -1,5 +1,155 @@
 [
   {
+    "id": "pisanello",
+    "name": "Пизанелло",
+    "path": "records/pisanello.json"
+  },
+  {
+    "id": "pinturicchio",
+    "name": "Пинтуриккьо",
+    "path": "records/pinturicchio.json"
+  },
+  {
+    "id": "piet_mondrian",
+    "name": "Пит Мондриан",
+    "path": "records/piet_mondrian.json"
+  },
+  {
+    "id": "pieter_aertsen",
+    "name": "Питер Артсен",
+    "path": "records/pieter_aertsen.json"
+  },
+  {
+    "id": "bruegel",
+    "name": "Питер Брейгель Старший",
+    "path": "records/bruegel.json"
+  },
+  {
+    "id": "pieter_boel",
+    "name": "Питер Буль",
+    "path": "records/pieter_boel.json"
+  },
+  {
+    "id": "pieter_van_roestraten",
+    "name": "Питер ван Рустратен",
+    "path": "records/pieter_van_roestraten.json"
+  },
+  {
+    "id": "pieter_quast",
+    "name": "Питер Кваст",
+    "path": "records/pieter_quast.json"
+  },
+  {
+    "id": "pieter_claesz",
+    "name": "Питер Клас",
+    "path": "records/pieter_claesz.json"
+  },
+  {
+    "id": "pieter_codde",
+    "name": "Питер Кодде",
+    "path": "records/pieter_codde.json"
+  },
+  {
+    "id": "pieter_lastman",
+    "name": "Питер Ластман",
+    "path": "records/pieter_lastman.json"
+  },
+  {
+    "id": "peter_paul_rubens",
+    "name": "Питер Пауль Рубенс",
+    "path": "records/peter_paul_rubens.json"
+  },
+  {
+    "id": "cleveland_funerary_portrait_1971_137",
+    "name": "Погребальный портрет из Кливленда (1971.137)",
+    "path": "records/cleveland_funerary_portrait_1971_137.json"
+  },
+  {
+    "id": "paul_nash",
+    "name": "Пол Нэш",
+    "path": "records/paul_nash.json"
+  },
+  {
+    "id": "pauline_knip",
+    "name": "Полина Книп",
+    "path": "records/pauline_knip.json"
+  },
+  {
+    "id": "gauguin",
+    "name": "Поль Гоген",
+    "path": "records/gauguin.json"
+  },
+  {
+    "id": "cezanne",
+    "name": "Поль Сезанн",
+    "path": "records/cezanne.json"
+  },
+  {
+    "id": "paul_signac",
+    "name": "Поль Синьяк",
+    "path": "records/paul_signac.json"
+  },
+  {
+    "id": "pompeo_batoni",
+    "name": "Помпео Батони",
+    "path": "records/pompeo_batoni.json"
+  },
+  {
+    "id": "funerary_portrait_of_aline",
+    "name": "Портрет Алины (Aline) из Хавары",
+    "path": "records/funerary_portrait_of_aline.json"
+  },
+  {
+    "id": "hermione_grammatike",
+    "name": "Портрет Гермионы Грамматики",
+    "path": "records/hermione_grammatike.json"
+  },
+  {
+    "id": "portrait_of_eutyches",
+    "name": "Портрет мальчика Евтиха",
+    "path": "records/portrait_of_eutyches.json"
+  },
+  {
+    "id": "prince_eugen",
+    "name": "Принц Евгений",
+    "path": "records/prince_eugen.json"
+  },
+  {
+    "id": "purkhu",
+    "name": "Пуркху",
+    "path": "records/purkhu.json"
+  },
+  {
+    "id": "pierre_henri_de_valenciennes",
+    "name": "Пьер Анри де Валансьен",
+    "path": "records/pierre_henri_de_valenciennes.json"
+  },
+  {
+    "id": "renoir",
+    "name": "Пьер Огюст Ренуар",
+    "path": "records/renoir.json"
+  },
+  {
+    "id": "piero_della_francesca",
+    "name": "Пьеро делла Франческа",
+    "path": "records/piero_della_francesca.json"
+  },
+  {
+    "id": "piero_del_pollaiuolo",
+    "name": "Пьеро дель Поллайоло",
+    "path": "records/piero_del_pollaiuolo.json"
+  },
+  {
+    "id": "piero_di_cosimo",
+    "name": "Пьеро ди Козимо",
+    "path": "records/piero_di_cosimo.json"
+  },
+  {
+    "id": "pietro_da_cortona",
+    "name": "Пьетро да Кортона",
+    "path": "records/pietro_da_cortona.json"
+  },
+  {
     "id": "pietro_longhi",
     "name": "Пьетро Лонги",
     "path": "records/pietro_longhi.json"
@@ -18,6 +168,11 @@
     "id": "petras_kalpokas",
     "name": "Пятрас Калпокас",
     "path": "records/petras_kalpokas.json"
+  },
+  {
+    "id": "rafael_barradas",
+    "name": "Рафаэль Баррадас",
+    "path": "records/rafael_barradas.json"
   },
   {
     "id": "raphael",
@@ -60,6 +215,11 @@
     "path": "records/magritte.json"
   },
   {
+    "id": "rita_angus",
+    "name": "Рита Ангус",
+    "path": "records/rita_angus.json"
+  },
+  {
     "id": "richard_bergh",
     "name": "Рихард Берг",
     "path": "records/richard_bergh.json"
@@ -68,6 +228,11 @@
     "id": "richard_gerstl",
     "name": "Рихард Герстль",
     "path": "records/richard_gerstl.json"
+  },
+  {
+    "id": "robert_delaunay",
+    "name": "Робер Делоне",
+    "path": "records/robert_delaunay.json"
   },
   {
     "id": "robert_campin",
@@ -153,6 +318,11 @@
     "id": "roelof_koets",
     "name": "Рулоф Кутс",
     "path": "records/roelof_koets.json"
+  },
+  {
+    "id": "sava_sumanovic",
+    "name": "Сава Шуманович",
+    "path": "records/sava_sumanovic.json"
   },
   {
     "id": "salomon_koninck",
@@ -300,6 +470,11 @@
     "path": "records/sodoma.json"
   },
   {
+    "id": "sonia_delaunay",
+    "name": "Соня Делоне",
+    "path": "records/sonia_delaunay.json"
+  },
+  {
     "id": "sophie_anderson",
     "name": "Софи Андерсон",
     "path": "records/sophie_anderson.json"
@@ -323,180 +498,5 @@
     "id": "susan_watkins",
     "name": "Сьюзен Уоткинс",
     "path": "records/susan_watkins.json"
-  },
-  {
-    "id": "susie_moore_barstow",
-    "name": "Сьюзи Мур Барстоу",
-    "path": "records/susie_moore_barstow.json"
-  },
-  {
-    "id": "sesshu_toyo",
-    "name": "Сэссю Тоё",
-    "path": "records/sesshu_toyo.json"
-  },
-  {
-    "id": "suze_robertson",
-    "name": "Сюзе Робертсон",
-    "path": "records/suze_robertson.json"
-  },
-  {
-    "id": "xia_gui",
-    "name": "Ся Гуй",
-    "path": "records/xia_gui.json"
-  },
-  {
-    "id": "xiao_yuncong",
-    "name": "Сяо Юньцун",
-    "path": "records/xiao_yuncong.json"
-  },
-  {
-    "id": "murakami",
-    "name": "Такаси Мураками",
-    "path": "records/murakami.json"
-  },
-  {
-    "id": "tanomura_chikuden",
-    "name": "Таномура Тикудэн",
-    "path": "records/tanomura_chikuden.json"
-  },
-  {
-    "id": "theo_van_doesburg",
-    "name": "Тео ван Дусбург",
-    "path": "records/theo_van_doesburg.json"
-  },
-  {
-    "id": "theodor_kittelsen",
-    "name": "Теодор Киттельсен",
-    "path": "records/theodor_kittelsen.json"
-  },
-  {
-    "id": "tepantitla_tlalocan",
-    "name": "Тепантитла: роспись «Тлалокан»",
-    "path": "records/tepantitla_tlalocan.json"
-  },
-  {
-    "id": "therese_schwartze",
-    "name": "Тереза Шварце",
-    "path": "records/therese_schwartze.json"
-  },
-  {
-    "id": "tetitla_murals",
-    "name": "Тетитла: росписи жилого комплекса",
-    "path": "records/tetitla_murals.json"
-  },
-  {
-    "id": "tivadar_csontvary_kosztka",
-    "name": "Тивадар Чонтвари-Костка",
-    "path": "records/tivadar_csontvary_kosztka.json"
-  },
-  {
-    "id": "tina_blau",
-    "name": "Тина Блау",
-    "path": "records/tina_blau.json"
-  },
-  {
-    "id": "tintoretto",
-    "name": "Тинторетто",
-    "path": "records/tintoretto.json"
-  },
-  {
-    "id": "titian",
-    "name": "Тициан Вечеллио",
-    "path": "records/titian.json"
-  },
-  {
-    "id": "tobias_verhaecht",
-    "name": "Тобиас Верхахт",
-    "path": "records/tobias_verhaecht.json"
-  },
-  {
-    "id": "thomas_de_keyser",
-    "name": "Томас де Кейзер",
-    "path": "records/thomas_de_keyser.json"
-  },
-  {
-    "id": "thomas_cole",
-    "name": "Томас Коул",
-    "path": "records/thomas_cole.json"
-  },
-  {
-    "id": "thomas_fearnley",
-    "name": "Томас Фернли",
-    "path": "records/thomas_fearnley.json"
-  },
-  {
-    "id": "thomas_ender",
-    "name": "Томас Эндер",
-    "path": "records/thomas_ender.json"
-  },
-  {
-    "id": "thorald_brendstrup",
-    "name": "Торальд Брендструп",
-    "path": "records/thorald_brendstrup.json"
-  },
-  {
-    "id": "thorvald_niss",
-    "name": "Торвальд Нисс",
-    "path": "records/thorvald_niss.json"
-  },
-  {
-    "id": "tensho_shubun",
-    "name": "Тэнсё Сюбун",
-    "path": "records/tensho_shubun.json"
-  },
-  {
-    "id": "tyko_sallinen",
-    "name": "Тюко Саллинен",
-    "path": "records/tyko_sallinen.json"
-  },
-  {
-    "id": "tyra_kleen",
-    "name": "Тюра Клеен",
-    "path": "records/tyra_kleen.json"
-  },
-  {
-    "id": "wu_daozi",
-    "name": "У Даоцзы",
-    "path": "records/wu_daozi.json"
-  },
-  {
-    "id": "ugolino_di_nerio",
-    "name": "Уголино ди Нерио",
-    "path": "records/ugolino_di_nerio.json"
-  },
-  {
-    "id": "blake",
-    "name": "Уильям Блейк",
-    "path": "records/blake.json"
-  },
-  {
-    "id": "william_turner",
-    "name": "Уильям Тёрнер",
-    "path": "records/william_turner.json"
-  },
-  {
-    "id": "william_holman_hunt",
-    "name": "Уильям Холман Хант",
-    "path": "records/william_holman_hunt.json"
-  },
-  {
-    "id": "olof_arborelius",
-    "name": "Улоф Арборелиус",
-    "path": "records/olof_arborelius.json"
-  },
-  {
-    "id": "ulrika_pasch",
-    "name": "Ульрика Фредрика Паш",
-    "path": "records/ulrika_pasch.json"
-  },
-  {
-    "id": "uno_troili",
-    "name": "Уно Троили",
-    "path": "records/uno_troili.json"
-  },
-  {
-    "id": "fanny_brate",
-    "name": "Фанни Брате",
-    "path": "records/fanny_brate.json"
   }
 ]

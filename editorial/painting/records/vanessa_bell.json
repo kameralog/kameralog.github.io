@@ -1,0 +1,31 @@
+{
+  "id": "vanessa_bell",
+  "name": "Ванесса Белл",
+  "latin": "Vanessa Bell",
+  "life": "1879–1961",
+  "tag": "Великобритания · группа Блумсбери",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Ванесса Белл (1879–1961). Великобритания · группа Блумсбери."
+    ],
+    "technique": [
+      "Опорная работа: «Пляж в Стадленде» (ок. 1912)."
+    ],
+    "innovation": "Посмотри, насколько фигуры различимы по силуэту и пятну, если не рассматривать лица.",
+    "caution": "На обороте работа Дункана Гранта, а не вторая композиция Белл.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Tate",
+      "url": "https://www.tate.org.uk/art/artworks/bell-studland-beach-verso-group-of-male-nudes-by-duncan-grant-t02080"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

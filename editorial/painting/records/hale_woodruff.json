@@ -1,0 +1,35 @@
+{
+  "id": "hale_woodruff",
+  "name": "Хейл Вудрафф",
+  "latin": "Hale Woodruff",
+  "life": "1900–1980",
+  "tag": "США · межвоенная монументальная живопись",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Хейл Вудрафф (1900–1980). США · межвоенная монументальная живопись."
+    ],
+    "technique": [
+      "В опорной работе «Восстание на «Амистаде»» (1939) использованы материалы: холст, масло."
+    ],
+    "innovation": "Вудрафф разделил историю восстания, суда и возвращения освобождённых пленников на отдельные сцены; первая панель сосредоточена на событии на борту.",
+    "caution": "Выбрана первая из трёх панелей, заказанных для Talladega College. Музей указывает, что Вудраффу помогал Роберт Л. Нил.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Terra Foundation for American Art и Art Bridges Foundation",
+      "url": "https://dma.org/art/exhibitions/hale-woodruffs-amistad-paintings"
+    },
+    {
+      "title": "Паспорт цикла: Art Bridges Foundation",
+      "url": "https://artbridgesfoundation.org/artworks/the-amistad-paintings"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

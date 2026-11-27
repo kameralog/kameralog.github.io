@@ -1,0 +1,35 @@
+{
+  "id": "toyen",
+  "name": "Тойен",
+  "latin": "Toyen",
+  "life": "1902–1980",
+  "tag": "Чехословакия · сюрреализм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Тойен (1902–1980). Чехословакия · сюрреализм."
+    ],
+    "technique": [
+      "Опорная работа: «Ужас» (1937)."
+    ],
+    "innovation": "Тойен не показывает источник опасности целиком: ограда и разрозненные предметы заставляют достраивать не показанное событие.",
+    "caution": "Тойен — имя, под которым художница работала. Fright и Horror в англоязычных материалах галереи относятся к одной работе 1937 года.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Национальная галерея в Праге",
+      "url": "https://artsandculture.google.com/story/who-is-toyen-the-national-gallery-in-prague/FAUBzZhqXH6kqw?hl=en"
+    },
+    {
+      "title": "Каталог: Национальная галерея в Праге",
+      "url": "https://sbirky.ngprague.cz/en/katalog?author=Toyen"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

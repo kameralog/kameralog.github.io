@@ -1,0 +1,31 @@
+{
+  "id": "yorozu_tetsugoro",
+  "name": "Ёродзу Тэцугоро",
+  "latin": "Yorozu Tetsugorō",
+  "life": "1885–1927",
+  "tag": "Япония · живопись ёга",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Ёродзу Тэцугоро (1885–1927). Япония · живопись ёга."
+    ],
+    "technique": [
+      "В опорной работе «Обнажённая красавица» (1912) использованы материалы: холст, масло."
+    ],
+    "innovation": "Как соотносятся упрощённый силуэт и ритм пышных растений вокруг него?",
+    "caution": "Это дипломная работа художника, предмет OI0003.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): National Museum of Modern Art, Tokyo",
+      "url": "https://www.momat.go.jp/en/collection/oi0003"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

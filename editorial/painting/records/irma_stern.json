@@ -1,0 +1,31 @@
+{
+  "id": "irma_stern",
+  "name": "Ирма Штерн",
+  "latin": "Irma Stern",
+  "life": "1894–1966",
+  "tag": "Южная Африка · модернизм и экспрессионизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Ирма Штерн (1894–1966). Южная Африка · модернизм и экспрессионизм."
+    ],
+    "technique": [
+      "В опорной работе «Молодая малайка с чёрными волосами» (1938) использованы материалы: холст, масло."
+    ],
+    "innovation": "Сопоставь цветовые решения в фигуре и фоне, прежде чем интерпретировать название портрета.",
+    "caution": "Название передано по выставочному источнику; оно само по себе не устанавливает самоидентификацию модели.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Lloyd Trust House; выставка Brücke-Museum",
+      "url": "https://www.bruecke-museum.de/en/programm/ausstellungen/3817/irma-stern-a-modern-artist-between-berlin-and-cape-town"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

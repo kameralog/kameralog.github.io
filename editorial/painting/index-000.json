@@ -1,5 +1,15 @@
 [
   {
+    "id": "aaron_douglas",
+    "name": "Аарон Дуглас",
+    "path": "records/aaron_douglas.json"
+  },
+  {
+    "id": "abanindranath_tagore",
+    "name": "Абаниндранат Тагор",
+    "path": "records/abanindranath_tagore.json"
+  },
+  {
     "id": "abraham_bloemaert",
     "name": "Абрахам Блумарт",
     "path": "records/abraham_bloemaert.json"
@@ -20,6 +30,11 @@
     "path": "records/abul_hasan.json"
   },
   {
+    "id": "august_macke",
+    "name": "Август Макке",
+    "path": "records/august_macke.json"
+  },
+  {
     "id": "august_malmstrom",
     "name": "Август Мальмстрём",
     "path": "records/august_malmstrom.json"
@@ -28,6 +43,11 @@
     "id": "august_hagborg",
     "name": "Август Хагборг",
     "path": "records/august_hagborg.json"
+  },
+  {
+    "id": "agnes_pelton",
+    "name": "Агнес Пелтон",
+    "path": "records/agnes_pelton.json"
   },
   {
     "id": "agostino_carracci",
@@ -300,6 +320,11 @@
     "path": "records/amelie_lundahl.json"
   },
   {
+    "id": "amrita_sher_gil",
+    "name": "Амрита Шер-Гил",
+    "path": "records/amrita_sher_gil.json"
+  },
+  {
     "id": "an_gyeon",
     "name": "Ан Гён",
     "path": "records/an_gyeon.json"
@@ -378,6 +403,11 @@
     "id": "rublev",
     "name": "Андрей Рублёв",
     "path": "records/rublev.json"
+  },
+  {
+    "id": "anita_malfatti",
+    "name": "Анита Малфатти",
+    "path": "records/anita_malfatti.json"
   },
   {
     "id": "anna_ancher",
@@ -468,35 +498,5 @@
     "id": "matisse",
     "name": "Анри Матисс",
     "path": "records/matisse.json"
-  },
-  {
-    "id": "henri_rousseau",
-    "name": "Анри Руссо",
-    "path": "records/henri_rousseau.json"
-  },
-  {
-    "id": "henri_edmond_cross",
-    "name": "Анри Эдмон Кросс",
-    "path": "records/henri_edmond_cross.json"
-  },
-  {
-    "id": "henriette_browne",
-    "name": "Анриетта Браун",
-    "path": "records/henriette_browne.json"
-  },
-  {
-    "id": "ans_van_den_berg",
-    "name": "Анс ван ден Берг",
-    "path": "records/ans_van_den_berg.json"
-  },
-  {
-    "id": "anshelm_schultzberg",
-    "name": "Ансхельм Шульцберг",
-    "path": "records/anshelm_schultzberg.json"
-  },
-  {
-    "id": "antanas_zmuidzinavicius",
-    "name": "Антанас Жмуйдзинавичюс",
-    "path": "records/antanas_zmuidzinavicius.json"
   }
 ]

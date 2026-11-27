@@ -1,0 +1,31 @@
+{
+  "id": "aaron_douglas",
+  "name": "Аарон Дуглас",
+  "latin": "Aaron Douglas",
+  "life": "1899–1979",
+  "tag": "США · Гарлемский ренессанс",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Аарон Дуглас (1899–1979). США · Гарлемский ренессанс."
+    ],
+    "technique": [
+      "В опорной работе «От рабства к Реконструкции» (1934) использованы материалы: холст, масло."
+    ],
+    "innovation": "Проследи, как силуэты и расходящиеся круги связывают разные эпизоды на одной панели.",
+    "caution": "Это одна панель цикла. Оценка прав на странице библиотеки относится к США.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Schomburg Center / New York Public Library",
+      "url": "https://digitalcollections.nypl.org/items/242f84e0-c6f4-012f-6fee-58d385a7bc34"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

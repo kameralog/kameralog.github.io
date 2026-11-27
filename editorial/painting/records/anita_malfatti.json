@@ -1,0 +1,31 @@
+{
+  "id": "anita_malfatti",
+  "name": "Анита Малфатти",
+  "latin": "Anita Malfatti",
+  "life": "1889–1964",
+  "tag": "Бразилия · бразильский модернизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Анита Малфатти (1889–1964). Бразилия · бразильский модернизм."
+    ],
+    "technique": [
+      "В опорной работе «Студентка» (1915–1916) использованы материалы: холст, масло."
+    ],
+    "innovation": "Сравни зелёные и фиолетовые участки с красными и жёлтыми тонами лица и одежды.",
+    "caution": "Датировка MASP относится к интервалу 1915–1916, а не только к 1916 году.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): MASP",
+      "url": "https://masp.org.br/en/collections/works/the-student"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

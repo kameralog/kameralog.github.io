@@ -1,5 +1,70 @@
 [
   {
+    "id": "basquiat",
+    "name": "Жан-Мишель Баския",
+    "path": "records/basquiat.json"
+  },
+  {
+    "id": "jean_simeon_chardin",
+    "name": "Жан-Симеон Шарден",
+    "path": "records/jean_simeon_chardin.json"
+  },
+  {
+    "id": "jean_etienne_liotard",
+    "name": "Жан-Этьен Лиотар",
+    "path": "records/jean_etienne_liotard.json"
+  },
+  {
+    "id": "jeanne_jacquemin",
+    "name": "Жанна Жакмен",
+    "path": "records/jeanne_jacquemin.json"
+  },
+  {
+    "id": "jeanne_rongier",
+    "name": "Жанна Ронжье",
+    "path": "records/jeanne_rongier.json"
+  },
+  {
+    "id": "miro",
+    "name": "Жоан Миро",
+    "path": "records/miro.json"
+  },
+  {
+    "id": "georges_braque",
+    "name": "Жорж Брак",
+    "path": "records/georges_braque.json"
+  },
+  {
+    "id": "georges_de_la_tour",
+    "name": "Жорж де Латур",
+    "path": "records/georges_de_la_tour.json"
+  },
+  {
+    "id": "georges_seurat",
+    "name": "Жорж Сёра",
+    "path": "records/georges_seurat.json"
+  },
+  {
+    "id": "juliette_wytsman",
+    "name": "Жюльетта Витсман",
+    "path": "records/juliette_wytsman.json"
+  },
+  {
+    "id": "yi_jehyeon",
+    "name": "И Джехён",
+    "path": "records/yi_jehyeon.json"
+  },
+  {
+    "id": "yi_nyeong",
+    "name": "И Нён",
+    "path": "records/yi_nyeong.json"
+  },
+  {
+    "id": "aivazovsky",
+    "name": "Иван Айвазовский",
+    "path": "records/aivazovsky.json"
+  },
+  {
     "id": "shishkin",
     "name": "Иван Шишкин",
     "path": "records/shishkin.json"
@@ -38,6 +103,11 @@
     "id": "johann_peter_krafft",
     "name": "Иоганн Петер Крафт",
     "path": "records/johann_peter_krafft.json"
+  },
+  {
+    "id": "irma_stern",
+    "name": "Ирма Штерн",
+    "path": "records/irma_stern.json"
   },
   {
     "id": "levitan",
@@ -305,6 +375,11 @@
     "path": "records/canaletto.json"
   },
   {
+    "id": "candido_portinari",
+    "name": "Кандиду Портинари",
+    "path": "records/candido_portinari.json"
+  },
+  {
     "id": "kano_motonobu",
     "name": "Кано Мотонобу",
     "path": "records/kano_motonobu.json"
@@ -423,80 +498,5 @@
     "id": "carl_tragardh",
     "name": "Карл Трегорд",
     "path": "records/carl_tragardh.json"
-  },
-  {
-    "id": "carl_fredrik_kiorboe",
-    "name": "Карл Фредрик Кьёрбу",
-    "path": "records/carl_fredrik_kiorboe.json"
-  },
-  {
-    "id": "carl_fredrik_von_breda",
-    "name": "Карл Фредрик фон Бреда",
-    "path": "records/carl_fredrik_von_breda.json"
-  },
-  {
-    "id": "carl_fredrik_hill",
-    "name": "Карл Фредрик Хилл",
-    "path": "records/carl_fredrik_hill.json"
-  },
-  {
-    "id": "carl_holsoe",
-    "name": "Карл Хольсёе",
-    "path": "records/carl_holsoe.json"
-  },
-  {
-    "id": "carl_spitzweg",
-    "name": "Карл Шпицвег",
-    "path": "records/carl_spitzweg.json"
-  },
-  {
-    "id": "carl_johansson",
-    "name": "Карл Юханссон",
-    "path": "records/carl_johansson.json"
-  },
-  {
-    "id": "karlis_padegs",
-    "name": "Карлис Падегс",
-    "path": "records/karlis_padegs.json"
-  },
-  {
-    "id": "carlo_dolci",
-    "name": "Карло Дольчи",
-    "path": "records/carlo_dolci.json"
-  },
-  {
-    "id": "carlo_crivelli",
-    "name": "Карло Кривелли",
-    "path": "records/carlo_crivelli.json"
-  },
-  {
-    "id": "carlo_maratta",
-    "name": "Карло Маратта",
-    "path": "records/carlo_maratta.json"
-  },
-  {
-    "id": "carlo_saraceni",
-    "name": "Карло Сарачени",
-    "path": "records/carlo_saraceni.json"
-  },
-  {
-    "id": "carlo_cignani",
-    "name": "Карло Чиньяни",
-    "path": "records/carlo_cignani.json"
-  },
-  {
-    "id": "karoly_kernstok",
-    "name": "Карой Керншток",
-    "path": "records/karoly_kernstok.json"
-  },
-  {
-    "id": "karoly_lotz",
-    "name": "Карой Лотц",
-    "path": "records/karoly_lotz.json"
-  },
-  {
-    "id": "karoly_marko_the_elder",
-    "name": "Карой Марко Старший",
-    "path": "records/karoly_marko_the_elder.json"
   }
 ]

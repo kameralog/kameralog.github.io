@@ -1,5 +1,240 @@
 [
   {
+    "id": "fredric_westin",
+    "name": "Фредрик Вестин",
+    "path": "records/fredric_westin.json"
+  },
+  {
+    "id": "kahlo",
+    "name": "Фрида Кало",
+    "path": "records/kahlo.json"
+  },
+  {
+    "id": "friedrich_amerling",
+    "name": "Фридрих Амерлинг",
+    "path": "records/friedrich_amerling.json"
+  },
+  {
+    "id": "friedrich_gauermann",
+    "name": "Фридрих Гауэрман",
+    "path": "records/friedrich_gauermann.json"
+  },
+  {
+    "id": "friedrich_loos",
+    "name": "Фридрих Лоос",
+    "path": "records/friedrich_loos.json"
+  },
+  {
+    "id": "fritz_petzholdt",
+    "name": "Фриц Петцхольдт",
+    "path": "records/fritz_petzholdt.json"
+  },
+  {
+    "id": "fritz_syberg",
+    "name": "Фриц Сюберг",
+    "path": "records/fritz_syberg.json"
+  },
+  {
+    "id": "frits_thaulow",
+    "name": "Фриц Таулов",
+    "path": "records/frits_thaulow.json"
+  },
+  {
+    "id": "fritz_thomsen",
+    "name": "Фриц Томсен",
+    "path": "records/fritz_thomsen.json"
+  },
+  {
+    "id": "bacon",
+    "name": "Фрэнсис Бэкон",
+    "path": "records/bacon.json"
+  },
+  {
+    "id": "frances_hodgkins",
+    "name": "Фрэнсис Ходжкинс",
+    "path": "records/frances_hodgkins.json"
+  },
+  {
+    "id": "fujiwara_nobuzane",
+    "name": "Фудзивара Нобудзанэ",
+    "path": "records/fujiwara_nobuzane.json"
+  },
+  {
+    "id": "fujiwara_takanobu",
+    "name": "Фудзивара Таканобу",
+    "path": "records/fujiwara_takanobu.json"
+  },
+  {
+    "id": "fujishima_takeji",
+    "name": "Фудзисима Такэдзи",
+    "path": "records/fujishima_takeji.json"
+  },
+  {
+    "id": "chaim_soutine",
+    "name": "Хаим Сутин",
+    "path": "records/chaim_soutine.json"
+  },
+  {
+    "id": "halfdan_egedius",
+    "name": "Хальфдан Эгедиус",
+    "path": "records/halfdan_egedius.json"
+  },
+  {
+    "id": "hanna_pauli",
+    "name": "Ханна Паули",
+    "path": "records/hanna_pauli.json"
+  },
+  {
+    "id": "hans_andersen_brendekilde",
+    "name": "Ханс Андерсен Брендекилле",
+    "path": "records/hans_andersen_brendekilde.json"
+  },
+  {
+    "id": "hans_gude",
+    "name": "Ханс Гуде",
+    "path": "records/hans_gude.json"
+  },
+  {
+    "id": "hans_smidth",
+    "name": "Ханс Смит",
+    "path": "records/hans_smidth.json"
+  },
+  {
+    "id": "han_gan",
+    "name": "Хань Гань",
+    "path": "records/han_gan.json"
+  },
+  {
+    "id": "harald_slott_moller",
+    "name": "Харальд Слотт-Мёллер",
+    "path": "records/harald_slott_moller.json"
+  },
+  {
+    "id": "harald_sohlberg",
+    "name": "Харальд Сульберг",
+    "path": "records/harald_sohlberg.json"
+  },
+  {
+    "id": "harriet_backer",
+    "name": "Харриет Баккер",
+    "path": "records/harriet_backer.json"
+  },
+  {
+    "id": "hashimoto_gaho",
+    "name": "Хасимото Гахо",
+    "path": "records/hashimoto_gaho.json"
+  },
+  {
+    "id": "hasegawa_tohaku",
+    "name": "Хасэгава Тохаку",
+    "path": "records/hasegawa_tohaku.json"
+  },
+  {
+    "id": "hale_woodruff",
+    "name": "Хейл Вудрафф",
+    "path": "records/hale_woodruff.json"
+  },
+  {
+    "id": "helen_mcnicoll",
+    "name": "Хелен Макниколл",
+    "path": "records/helen_mcnicoll.json"
+  },
+  {
+    "id": "helena_westermarck",
+    "name": "Хелена Вестермарк",
+    "path": "records/helena_westermarck.json"
+  },
+  {
+    "id": "helene_schjerfbeck",
+    "name": "Хелена Шерфбек",
+    "path": "records/helene_schjerfbeck.json"
+  },
+  {
+    "id": "helmer_osslund",
+    "name": "Хельмер Осслунд",
+    "path": "records/helmer_osslund.json"
+  },
+  {
+    "id": "hendrick_avercamp",
+    "name": "Хендрик Аверкамп",
+    "path": "records/hendrick_avercamp.json"
+  },
+  {
+    "id": "hendrick_van_steenwyck_the_younger",
+    "name": "Хендрик ван Стенвейк Младший",
+    "path": "records/hendrick_van_steenwyck_the_younger.json"
+  },
+  {
+    "id": "hendrick_van_steenwyck_the_elder",
+    "name": "Хендрик ван Стенвейк Старший",
+    "path": "records/hendrick_van_steenwyck_the_elder.json"
+  },
+  {
+    "id": "hendrick_goltzius",
+    "name": "Хендрик Гольциус",
+    "path": "records/hendrick_goltzius.json"
+  },
+  {
+    "id": "hendrick_dubbels",
+    "name": "Хендрик Дюббелс",
+    "path": "records/hendrick_dubbels.json"
+  },
+  {
+    "id": "hendrick_martensz_sorgh",
+    "name": "Хендрик Мартенс Сорг",
+    "path": "records/hendrick_martensz_sorgh.json"
+  },
+  {
+    "id": "hendrick_ter_brugghen",
+    "name": "Хендрик тер Брюгген",
+    "path": "records/hendrick_ter_brugghen.json"
+  },
+  {
+    "id": "herman_van_swanevelt",
+    "name": "Херман ван Сваневелт",
+    "path": "records/herman_van_swanevelt.json"
+  },
+  {
+    "id": "herman_norrman",
+    "name": "Херман Норрман",
+    "path": "records/herman_norrman.json"
+  },
+  {
+    "id": "herman_saftleven",
+    "name": "Херман Сафтлевен",
+    "path": "records/herman_saftleven.json"
+  },
+  {
+    "id": "herri_met_de_bles",
+    "name": "Херри мет де Блес",
+    "path": "records/herri_met_de_bles.json"
+  },
+  {
+    "id": "hildegard_thorell",
+    "name": "Хильдегард Торелль",
+    "path": "records/hildegard_thorell.json"
+  },
+  {
+    "id": "hilma_af_klint",
+    "name": "Хильма аф Клинт",
+    "path": "records/hilma_af_klint.json"
+  },
+  {
+    "id": "hishida_shunso",
+    "name": "Хисида Сюнсо",
+    "path": "records/hishida_shunso.json"
+  },
+  {
+    "id": "joaquin_torres_garcia",
+    "name": "Хоакин Торрес-Гарсия",
+    "path": "records/joaquin_torres_garcia.json"
+  },
+  {
+    "id": "holger_drachmann",
+    "name": "Хольгер Дракман",
+    "path": "records/holger_drachmann.json"
+  },
+  {
     "id": "orozco",
     "name": "Хосе Клементе Ороско",
     "path": "records/orozco.json"
@@ -103,6 +338,11 @@
     "id": "chen_hongshou",
     "name": "Чэнь Хуншоу",
     "path": "records/chen_hongshou.json"
+  },
+  {
+    "id": "chen_cheng_po",
+    "name": "Чэнь Чэнбо",
+    "path": "records/chen_cheng_po.json"
   },
   {
     "id": "sandor_bortnyik",
@@ -258,245 +498,5 @@
     "id": "eilif_peterssen",
     "name": "Эйлиф Петерссен",
     "path": "records/eilif_peterssen.json"
-  },
-  {
-    "id": "eleanor_fortescue_brickdale",
-    "name": "Элеонора Фортескью-Брикдейл",
-    "path": "records/eleanor_fortescue_brickdale.json"
-  },
-  {
-    "id": "elias_martin",
-    "name": "Элиас Мартин",
-    "path": "records/elias_martin.json"
-  },
-  {
-    "id": "elisa_de_gamond",
-    "name": "Элиза де Гамонд",
-    "path": "records/elisa_de_gamond.json"
-  },
-  {
-    "id": "elizabeth_butler",
-    "name": "Элизабет Батлер",
-    "path": "records/elizabeth_butler.json"
-  },
-  {
-    "id": "elizabeth_jane_gardner",
-    "name": "Элизабет Джейн Гарднер",
-    "path": "records/elizabeth_jane_gardner.json"
-  },
-  {
-    "id": "elisabeth_jerichau_baumann",
-    "name": "Элизабет Йерихау-Бауман",
-    "path": "records/elisabeth_jerichau_baumann.json"
-  },
-  {
-    "id": "elisabeth_keyser",
-    "name": "Элизабет Кейзер",
-    "path": "records/elisabeth_keyser.json"
-  },
-  {
-    "id": "elisabeth_louise_vigee_le_brun",
-    "name": "Элизабет Луиза Виже-Лебрен",
-    "path": "records/elisabeth_louise_vigee_le_brun.json"
-  },
-  {
-    "id": "elizabeth_nourse",
-    "name": "Элизабет Нурс",
-    "path": "records/elizabeth_nourse.json"
-  },
-  {
-    "id": "elizabeth_forbes",
-    "name": "Элизабет Форбс",
-    "path": "records/elizabeth_forbes.json"
-  },
-  {
-    "id": "elisabeth_sophie_cheron",
-    "name": "Элизабет-Софи Шерон",
-    "path": "records/elisabeth_sophie_cheron.json"
-  },
-  {
-    "id": "elisabetta_sirani",
-    "name": "Элизабетта Сирани",
-    "path": "records/elisabetta_sirani.json"
-  },
-  {
-    "id": "elin_danielson_gambogi",
-    "name": "Элин Даниельсон-Гамбоджи",
-    "path": "records/elin_danielson_gambogi.json"
-  },
-  {
-    "id": "alice_chapman",
-    "name": "Элис Чапмен",
-    "path": "records/alice_chapman.json"
-  },
-  {
-    "id": "ellen_day_hale",
-    "name": "Эллен Дэй Хейл",
-    "path": "records/ellen_day_hale.json"
-  },
-  {
-    "id": "ellen_thesleff",
-    "name": "Эллен Теслефф",
-    "path": "records/ellen_thesleff.json"
-  },
-  {
-    "id": "ellis_rowan",
-    "name": "Эллис Роуэн",
-    "path": "records/ellis_rowan.json"
-  },
-  {
-    "id": "el_greco",
-    "name": "Эль Греко",
-    "path": "records/el_greco.json"
-  },
-  {
-    "id": "lissitzky",
-    "name": "Эль Лисицкий",
-    "path": "records/lissitzky.json"
-  },
-  {
-    "id": "emanuel_larsen",
-    "name": "Эмануэль Ларсен",
-    "path": "records/emanuel_larsen.json"
-  },
-  {
-    "id": "emily_mary_osborn",
-    "name": "Эмили Мэри Осборн",
-    "path": "records/emily_mary_osborn.json"
-  },
-  {
-    "id": "emilie_mundt",
-    "name": "Эмилия Мундт",
-    "path": "records/emilie_mundt.json"
-  },
-  {
-    "id": "emil_ditlev_baerentzen",
-    "name": "Эмиль Дитлев Берентцен",
-    "path": "records/emil_ditlev_baerentzen.json"
-  },
-  {
-    "id": "emil_nolde",
-    "name": "Эмиль Нольде",
-    "path": "records/emil_nolde.json"
-  },
-  {
-    "id": "emil_normann",
-    "name": "Эмиль Норманн",
-    "path": "records/emil_normann.json"
-  },
-  {
-    "id": "emil_filla",
-    "name": "Эмиль Филла",
-    "path": "records/emil_filla.json"
-  },
-  {
-    "id": "emil_osterman",
-    "name": "Эмиль Эстерман",
-    "path": "records/emil_osterman.json"
-  },
-  {
-    "id": "emil_jakob_schindler",
-    "name": "Эмиль Якоб Шиндлер",
-    "path": "records/emil_jakob_schindler.json"
-  },
-  {
-    "id": "emma_lambotte",
-    "name": "Эмма Ламботт",
-    "path": "records/emma_lambotte.json"
-  },
-  {
-    "id": "emma_lowstadt_chadwick",
-    "name": "Эмма Лёвстедт-Чедвик",
-    "path": "records/emma_lowstadt_chadwick.json"
-  },
-  {
-    "id": "emma_sandys",
-    "name": "Эмма Сэндис",
-    "path": "records/emma_sandys.json"
-  },
-  {
-    "id": "emma_thomsen",
-    "name": "Эмма Томсен",
-    "path": "records/emma_thomsen.json"
-  },
-  {
-    "id": "warhol",
-    "name": "Энди Уорхол",
-    "path": "records/warhol.json"
-  },
-  {
-    "id": "wyeth",
-    "name": "Эндрю Уайет",
-    "path": "records/wyeth.json"
-  },
-  {
-    "id": "anne_killigrew",
-    "name": "Энн Киллигрю",
-    "path": "records/anne_killigrew.json"
-  },
-  {
-    "id": "eni",
-    "name": "Энъи",
-    "path": "records/eni.json"
-  },
-  {
-    "id": "erik_werenskiold",
-    "name": "Эрик Вереншёлль",
-    "path": "records/erik_werenskiold.json"
-  },
-  {
-    "id": "ercole_de_roberti",
-    "name": "Эрколе де Роберти",
-    "path": "records/ercole_de_roberti.json"
-  },
-  {
-    "id": "ernest_bieler",
-    "name": "Эрнест Билер",
-    "path": "records/ernest_bieler.json"
-  },
-  {
-    "id": "ernst_ludwig_kirchner",
-    "name": "Эрнст Людвиг Кирхнер",
-    "path": "records/ernst_ludwig_kirchner.json"
-  },
-  {
-    "id": "ernst_meyer",
-    "name": "Эрнст Мейер",
-    "path": "records/ernst_meyer.json"
-  },
-  {
-    "id": "ernst_josephson",
-    "name": "Эрнст Юсефсон",
-    "path": "records/ernst_josephson.json"
-  },
-  {
-    "id": "esaias_boursse",
-    "name": "Эсайас Бурсе",
-    "path": "records/esaias_boursse.json"
-  },
-  {
-    "id": "esaias_van_de_velde",
-    "name": "Эсайас ван де Велде",
-    "path": "records/esaias_van_de_velde.json"
-  },
-  {
-    "id": "eustache_le_sueur",
-    "name": "Эсташ Лесюэр",
-    "path": "records/eustache_le_sueur.json"
-  },
-  {
-    "id": "ester_almqvist",
-    "name": "Эстер Альмквист",
-    "path": "records/ester_almqvist.json"
-  },
-  {
-    "id": "ethel_carrick",
-    "name": "Этель Кэррик",
-    "path": "records/ethel_carrick.json"
-  },
-  {
-    "id": "euphrosine_beernaert",
-    "name": "Эфрозина Бернарт",
-    "path": "records/euphrosine_beernaert.json"
   }
 ]

@@ -1,0 +1,31 @@
+{
+  "id": "david_bomberg",
+  "name": "Дэвид Бомберг",
+  "latin": "David Bomberg",
+  "life": "1890–1957",
+  "tag": "Великобритания · ранний модернизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Дэвид Бомберг (1890–1957). Великобритания · ранний модернизм."
+    ],
+    "technique": [
+      "Опорная работа: «Грязевая ванна» (1914)."
+    ],
+    "innovation": "Попробуй прочитать одни и те же угловатые формы сначала как человеческие тела, затем как цветовые фигуры.",
+    "caution": "Картина T00656 и подготовительный этюд T01963 — отдельные работы.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Tate",
+      "url": "https://www.tate.org.uk/art/artworks/bomberg-the-mud-bath-t00656"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

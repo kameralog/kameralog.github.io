@@ -1,0 +1,35 @@
+{
+  "id": "emilio_pettoruti",
+  "name": "Эмилио Петторути",
+  "latin": "Emilio Pettoruti",
+  "life": "1892–1971",
+  "tag": "Аргентина · кубизм и модернизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Эмилио Петторути (1892–1971). Аргентина · кубизм и модернизм."
+    ],
+    "technique": [
+      "В опорной работе «Песня народа» (1927) использованы материалы: дерево, масло."
+    ],
+    "innovation": "Гитариста, бандонеониста и певца Петторути собирает из геометрических цветовых плоскостей, сохраняя приметы уличной музыки Буэнос-Айреса.",
+    "caution": "1920 год относится к началу серии уличных музыкантов, а не к картине на дереве 1927 года.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): MALBA",
+      "url": "https://coleccion.malba.org.ar/Detail/objects/760"
+    },
+    {
+      "title": "Разбор произведения: MALBA",
+      "url": "https://coleccion.malba.org.ar/la-cancion-del-pueblo/"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

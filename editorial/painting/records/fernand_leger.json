@@ -1,0 +1,31 @@
+{
+  "id": "fernand_leger",
+  "name": "Фернан Леже",
+  "latin": "Fernand Léger",
+  "life": "1881–1955",
+  "tag": "Франция · кубизм и городская живопись",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Фернан Леже (1881–1955). Франция · кубизм и городская живопись."
+    ],
+    "technique": [
+      "Опорная работа: «Город» (1919)."
+    ],
+    "innovation": "Найди места, где буквы, фигуры и лестницы работают как элементы одного ритма.",
+    "caution": "В музее хранится и отдельный фрагмент. Здесь выбран полный «Город», объект 53928.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Philadelphia Museum of Art",
+      "url": "https://www.philamuseum.org/objects/53928"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

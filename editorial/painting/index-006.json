@@ -1,5 +1,100 @@
 [
   {
+    "id": "lorenzo_monaco",
+    "name": "Лоренцо Монако",
+    "path": "records/lorenzo_monaco.json"
+  },
+  {
+    "id": "ludovico_cardi",
+    "name": "Лудовико Карди",
+    "path": "records/ludovico_cardi.json"
+  },
+  {
+    "id": "louis_gurlitt",
+    "name": "Луи Гурлитт",
+    "path": "records/louis_gurlitt.json"
+  },
+  {
+    "id": "louis_jean_desprez",
+    "name": "Луи Жан Депре",
+    "path": "records/louis_jean_desprez.json"
+  },
+  {
+    "id": "louise_abbema",
+    "name": "Луиза Аббема",
+    "path": "records/louise_abbema.json"
+  },
+  {
+    "id": "louise_de_hem",
+    "name": "Луиза де Хем",
+    "path": "records/louise_de_hem.json"
+  },
+  {
+    "id": "louise_jopling",
+    "name": "Луиза Джоплинг",
+    "path": "records/louise_jopling.json"
+  },
+  {
+    "id": "louise_catherine_breslau",
+    "name": "Луиза Катрин Бреслау",
+    "path": "records/louise_catherine_breslau.json"
+  },
+  {
+    "id": "louise_moillon",
+    "name": "Луиза Муайон",
+    "path": "records/louise_moillon.json"
+  },
+  {
+    "id": "louise_rayner",
+    "name": "Луиза Рейнер",
+    "path": "records/louise_rayner.json"
+  },
+  {
+    "id": "louise_heger",
+    "name": "Луиза Эгер",
+    "path": "records/louise_heger.json"
+  },
+  {
+    "id": "louisa_anne_meredith",
+    "name": "Луиза Энн Мередит",
+    "path": "records/louisa_anne_meredith.json"
+  },
+  {
+    "id": "luca_giordano",
+    "name": "Лука Джордано",
+    "path": "records/luca_giordano.json"
+  },
+  {
+    "id": "luca_cambiaso",
+    "name": "Лука Камбьязо",
+    "path": "records/luca_cambiaso.json"
+  },
+  {
+    "id": "luca_signorelli",
+    "name": "Лука Синьорелли",
+    "path": "records/luca_signorelli.json"
+  },
+  {
+    "id": "lucas_van_leyden",
+    "name": "Лукас ван Лейден",
+    "path": "records/lucas_van_leyden.json"
+  },
+  {
+    "id": "lucas_cranach_the_elder",
+    "name": "Лукас Кранах Старший",
+    "path": "records/lucas_cranach_the_elder.json"
+  },
+  {
+    "id": "liubov_popova",
+    "name": "Любовь Попова",
+    "path": "records/liubov_popova.json"
+  },
+  {
+    "id": "ludvig_karsten",
+    "name": "Людвиг Карстен",
+    "path": "records/ludvig_karsten.json"
+  },
+  {
     "id": "ludvig_find",
     "name": "Людвиг Финн",
     "path": "records/ludvig_find.json"
@@ -70,6 +165,11 @@
     "path": "records/michael_dahl.json"
   },
   {
+    "id": "max_beckmann",
+    "name": "Макс Бекман",
+    "path": "records/max_beckmann.json"
+  },
+  {
     "id": "max_buri",
     "name": "Макс Бури",
     "path": "records/max_buri.json"
@@ -93,6 +193,11 @@
     "id": "manuel_panselinos",
     "name": "Мануил Панселин",
     "path": "records/manuel_panselinos.json"
+  },
+  {
+    "id": "margaret_preston",
+    "name": "Маргарет Престон",
+    "path": "records/margaret_preston.json"
   },
   {
     "id": "margaret_stoddart",
@@ -180,6 +285,11 @@
     "path": "records/marie_denise_villers.json"
   },
   {
+    "id": "marianne_von_werefkin",
+    "name": "Марианна Верёвкина",
+    "path": "records/marianne_von_werefkin.json"
+  },
+  {
     "id": "marianne_stokes",
     "name": "Марианна Стокс",
     "path": "records/marianne_stokes.json"
@@ -203,6 +313,11 @@
     "id": "marie_bashkirtseff",
     "name": "Мария Башкирцева",
     "path": "records/marie_bashkirtseff.json"
+  },
+  {
+    "id": "maria_blanchard",
+    "name": "Мария Бланшар",
+    "path": "records/maria_blanchard.json"
   },
   {
     "id": "maria_van_oosterwijck",
@@ -280,6 +395,11 @@
     "path": "records/marcus_larson.json"
   },
   {
+    "id": "marsden_hartley",
+    "name": "Марсден Хартли",
+    "path": "records/marsden_hartley.json"
+  },
+  {
     "id": "marthe_donas",
     "name": "Марта Донас",
     "path": "records/marthe_donas.json"
@@ -335,6 +455,11 @@
     "path": "records/matthias_stom.json"
   },
   {
+    "id": "mahmoud_said",
+    "name": "Махмуд Саид",
+    "path": "records/mahmoud_said.json"
+  },
+  {
     "id": "matsumura_goshun",
     "name": "Мацумура Госюн",
     "path": "records/matsumura_goshun.json"
@@ -373,130 +498,5 @@
     "id": "miklos_barabas",
     "name": "Миклош Барабаш",
     "path": "records/miklos_barabas.json"
-  },
-  {
-    "id": "mikolas_ales",
-    "name": "Миколаш Алеш",
-    "path": "records/mikolas_ales.json"
-  },
-  {
-    "id": "mina_arndt",
-    "name": "Мина Арндт",
-    "path": "records/mina_arndt.json"
-  },
-  {
-    "id": "mina_carlson_bredberg",
-    "name": "Мина Карлсон-Бредберг",
-    "path": "records/mina_carlson_bredberg.json"
-  },
-  {
-    "id": "vrubel",
-    "name": "Михаил Врубель",
-    "path": "records/vrubel.json"
-  },
-  {
-    "id": "larionov",
-    "name": "Михаил Ларионов",
-    "path": "records/larionov.json"
-  },
-  {
-    "id": "mihaly_munkacsy",
-    "name": "Михай Мункачи",
-    "path": "records/mihaly_munkacsy.json"
-  },
-  {
-    "id": "michaelina_wautier",
-    "name": "Михаэлина Ваутье",
-    "path": "records/michaelina_wautier.json"
-  },
-  {
-    "id": "michael_ancher",
-    "name": "Михаэль Анкер",
-    "path": "records/michael_ancher.json"
-  },
-  {
-    "id": "maude_burge",
-    "name": "Мод Бёрдж",
-    "path": "records/maude_burge.json"
-  },
-  {
-    "id": "maud_sherwood",
-    "name": "Мод Шервуд",
-    "path": "records/maud_sherwood.json"
-  },
-  {
-    "id": "moyses_van_wtenbrouck",
-    "name": "Мозес ван Эйтенбрук",
-    "path": "records/moyses_van_wtenbrouck.json"
-  },
-  {
-    "id": "mokuan_reien",
-    "name": "Мокуан Рэйэн",
-    "path": "records/mokuan_reien.json"
-  },
-  {
-    "id": "moretto_da_brescia",
-    "name": "Моретто да Брешиа",
-    "path": "records/moretto_da_brescia.json"
-  },
-  {
-    "id": "moritz_von_schwind",
-    "name": "Мориц фон Швинд",
-    "path": "records/moritz_von_schwind.json"
-  },
-  {
-    "id": "muqi_fachang",
-    "name": "Муци Фачан",
-    "path": "records/muqi_fachang.json"
-  },
-  {
-    "id": "mary_beale",
-    "name": "Мэри Бил",
-    "path": "records/mary_beale.json"
-  },
-  {
-    "id": "mary_blood_mellen",
-    "name": "Мэри Блад Меллен",
-    "path": "records/mary_blood_mellen.json"
-  },
-  {
-    "id": "mary_cassatt",
-    "name": "Мэри Кассат",
-    "path": "records/mary_cassatt.json"
-  },
-  {
-    "id": "mary_lizzie_macomber",
-    "name": "Мэри Лиззи Макомбер",
-    "path": "records/mary_lizzie_macomber.json"
-  },
-  {
-    "id": "mary_moser",
-    "name": "Мэри Мозер",
-    "path": "records/mary_moser.json"
-  },
-  {
-    "id": "mary_fairchild_macmonnies_low",
-    "name": "Мэри Фэрчайлд Макмоннис Лоу",
-    "path": "records/mary_fairchild_macmonnies_low.json"
-  },
-  {
-    "id": "mary_hiester_reid",
-    "name": "Мэри Хистер Рид",
-    "path": "records/mary_hiester_reid.json"
-  },
-  {
-    "id": "nainsukh",
-    "name": "Найнсукх",
-    "path": "records/nainsukh.json"
-  },
-  {
-    "id": "nasiruddin",
-    "name": "Насируддин",
-    "path": "records/nasiruddin.json"
-  },
-  {
-    "id": "goncharova",
-    "name": "Наталья Гончарова",
-    "path": "records/goncharova.json"
   }
 ]

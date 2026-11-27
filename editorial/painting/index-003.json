@@ -1,5 +1,60 @@
 [
   {
+    "id": "jane_sutherland",
+    "name": "Джейн Сазерленд",
+    "path": "records/jane_sutherland.json"
+  },
+  {
+    "id": "pollock",
+    "name": "Джексон Поллок",
+    "path": "records/pollock.json"
+  },
+  {
+    "id": "jenny_montigny",
+    "name": "Дженни Монтиньи",
+    "path": "records/jenny_montigny.json"
+  },
+  {
+    "id": "jennie_augusta_brownscombe",
+    "name": "Дженни Огаста Браунскомб",
+    "path": "records/jennie_augusta_brownscombe.json"
+  },
+  {
+    "id": "gentile_bellini",
+    "name": "Джентиле Беллини",
+    "path": "records/gentile_bellini.json"
+  },
+  {
+    "id": "gentile_da_fabriano",
+    "name": "Джентиле да Фабриано",
+    "path": "records/gentile_da_fabriano.json"
+  },
+  {
+    "id": "jessica_hayllar",
+    "name": "Джессика Хейллар",
+    "path": "records/jessica_hayllar.json"
+  },
+  {
+    "id": "girolamo_romanino",
+    "name": "Джироламо Романино",
+    "path": "records/girolamo_romanino.json"
+  },
+  {
+    "id": "gioacchino_assereto",
+    "name": "Джоаккино Ассерето",
+    "path": "records/gioacchino_assereto.json"
+  },
+  {
+    "id": "joan_carlile",
+    "name": "Джоан Карлайл",
+    "path": "records/joan_carlile.json"
+  },
+  {
+    "id": "joanna_mary_wells",
+    "name": "Джоанна Мэри Уэллс",
+    "path": "records/joanna_mary_wells.json"
+  },
+  {
     "id": "giovanna_garzoni",
     "name": "Джованна Гарцони",
     "path": "records/giovanna_garzoni.json"
@@ -320,6 +375,11 @@
     "path": "records/gyula_rudnay.json"
   },
   {
+    "id": "david_bomberg",
+    "name": "Дэвид Бомберг",
+    "path": "records/david_bomberg.json"
+  },
+  {
     "id": "hockney",
     "name": "Дэвид Хокни",
     "path": "records/hockney.json"
@@ -353,6 +413,11 @@
     "id": "jeno_paizs_goebel",
     "name": "Енё Пайж-Гёбель",
     "path": "records/jeno_paizs_goebel.json"
+  },
+  {
+    "id": "yorozu_tetsugoro",
+    "name": "Ёродзу Тэцугоро",
+    "path": "records/yorozu_tetsugoro.json"
   },
   {
     "id": "yosa_buson",
@@ -433,70 +498,5 @@
     "id": "jean_marc_nattier",
     "name": "Жан-Марк Натье",
     "path": "records/jean_marc_nattier.json"
-  },
-  {
-    "id": "basquiat",
-    "name": "Жан-Мишель Баския",
-    "path": "records/basquiat.json"
-  },
-  {
-    "id": "jean_simeon_chardin",
-    "name": "Жан-Симеон Шарден",
-    "path": "records/jean_simeon_chardin.json"
-  },
-  {
-    "id": "jean_etienne_liotard",
-    "name": "Жан-Этьен Лиотар",
-    "path": "records/jean_etienne_liotard.json"
-  },
-  {
-    "id": "jeanne_jacquemin",
-    "name": "Жанна Жакмен",
-    "path": "records/jeanne_jacquemin.json"
-  },
-  {
-    "id": "jeanne_rongier",
-    "name": "Жанна Ронжье",
-    "path": "records/jeanne_rongier.json"
-  },
-  {
-    "id": "miro",
-    "name": "Жоан Миро",
-    "path": "records/miro.json"
-  },
-  {
-    "id": "georges_braque",
-    "name": "Жорж Брак",
-    "path": "records/georges_braque.json"
-  },
-  {
-    "id": "georges_de_la_tour",
-    "name": "Жорж де Латур",
-    "path": "records/georges_de_la_tour.json"
-  },
-  {
-    "id": "georges_seurat",
-    "name": "Жорж Сёра",
-    "path": "records/georges_seurat.json"
-  },
-  {
-    "id": "juliette_wytsman",
-    "name": "Жюльетта Витсман",
-    "path": "records/juliette_wytsman.json"
-  },
-  {
-    "id": "yi_jehyeon",
-    "name": "И Джехён",
-    "path": "records/yi_jehyeon.json"
-  },
-  {
-    "id": "yi_nyeong",
-    "name": "И Нён",
-    "path": "records/yi_nyeong.json"
-  },
-  {
-    "id": "aivazovsky",
-    "name": "Иван Айвазовский",
-    "path": "records/aivazovsky.json"
   }
 ]

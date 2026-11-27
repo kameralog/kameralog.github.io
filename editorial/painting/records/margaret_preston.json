@@ -1,0 +1,31 @@
+{
+  "id": "margaret_preston",
+  "name": "Маргарет Престон",
+  "latin": "Margaret Preston",
+  "life": "1875–1963",
+  "tag": "Австралия · межвоенный натюрморт",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Маргарет Престон (1875–1963). Австралия · межвоенный натюрморт."
+    ],
+    "technique": [
+      "В опорной работе «Синяя утварь» (1927) использованы материалы: масло на холсте, укреплённом на оргалите."
+    ],
+    "innovation": "Престон сокращает набор цветов и сводит повседневные предметы к отчётливым основным формам.",
+    "caution": "Название связано с домашней утварью: музей отмечает, что Престон называла сосуды implements. Выбран предмет OA7.1960.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Art Gallery of New South Wales",
+      "url": "https://www.artgallery.nsw.gov.au/collection/works/OA7.1960/"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

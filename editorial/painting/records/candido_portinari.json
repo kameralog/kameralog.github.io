@@ -1,0 +1,35 @@
+{
+  "id": "candido_portinari",
+  "name": "Кандиду Портинари",
+  "latin": "Candido Portinari",
+  "life": "1903–1962",
+  "tag": "Бразилия · социальная живопись",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Кандиду Портинари (1903–1962). Бразилия · социальная живопись."
+    ],
+    "technique": [
+      "В опорной работе «Кофе» (1935) использованы материалы: холст, масло."
+    ],
+    "innovation": "Портинари размещает сбор и переноску кофе на разных планах, показывая несколько стадий работы в одном пространстве.",
+    "caution": "Выбрана картина FCO-1191 из собрания MNBA, а не другая работа Портинари о сборе кофе.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Museu Nacional de Belas Artes, Рио-де-Жанейро",
+      "url": "https://www.portinari.org.br/pt/acervo/obras/16371/cafe"
+    },
+    {
+      "title": "Фотобиография: Ministério da Saúde",
+      "url": "http://www.ccms.saude.gov.br/portinari/fotobiografia.php"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

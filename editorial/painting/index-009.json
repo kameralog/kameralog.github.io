@@ -1,5 +1,205 @@
 [
   {
+    "id": "susie_moore_barstow",
+    "name": "Сьюзи Мур Барстоу",
+    "path": "records/susie_moore_barstow.json"
+  },
+  {
+    "id": "sesshu_toyo",
+    "name": "Сэссю Тоё",
+    "path": "records/sesshu_toyo.json"
+  },
+  {
+    "id": "suzanne_valadon",
+    "name": "Сюзанна Валадон",
+    "path": "records/suzanne_valadon.json"
+  },
+  {
+    "id": "suze_robertson",
+    "name": "Сюзе Робертсон",
+    "path": "records/suze_robertson.json"
+  },
+  {
+    "id": "xu_beihong",
+    "name": "Сюй Бэйхун",
+    "path": "records/xu_beihong.json"
+  },
+  {
+    "id": "xia_gui",
+    "name": "Ся Гуй",
+    "path": "records/xia_gui.json"
+  },
+  {
+    "id": "xiao_yuncong",
+    "name": "Сяо Юньцун",
+    "path": "records/xiao_yuncong.json"
+  },
+  {
+    "id": "murakami",
+    "name": "Такаси Мураками",
+    "path": "records/murakami.json"
+  },
+  {
+    "id": "tanomura_chikuden",
+    "name": "Таномура Тикудэн",
+    "path": "records/tanomura_chikuden.json"
+  },
+  {
+    "id": "tarsila_do_amaral",
+    "name": "Тарсила ду Амарал",
+    "path": "records/tarsila_do_amaral.json"
+  },
+  {
+    "id": "theo_van_doesburg",
+    "name": "Тео ван Дусбург",
+    "path": "records/theo_van_doesburg.json"
+  },
+  {
+    "id": "theodor_kittelsen",
+    "name": "Теодор Киттельсен",
+    "path": "records/theodor_kittelsen.json"
+  },
+  {
+    "id": "tepantitla_tlalocan",
+    "name": "Тепантитла: роспись «Тлалокан»",
+    "path": "records/tepantitla_tlalocan.json"
+  },
+  {
+    "id": "therese_schwartze",
+    "name": "Тереза Шварце",
+    "path": "records/therese_schwartze.json"
+  },
+  {
+    "id": "tetitla_murals",
+    "name": "Тетитла: росписи жилого комплекса",
+    "path": "records/tetitla_murals.json"
+  },
+  {
+    "id": "tivadar_csontvary_kosztka",
+    "name": "Тивадар Чонтвари-Костка",
+    "path": "records/tivadar_csontvary_kosztka.json"
+  },
+  {
+    "id": "tina_blau",
+    "name": "Тина Блау",
+    "path": "records/tina_blau.json"
+  },
+  {
+    "id": "tintoretto",
+    "name": "Тинторетто",
+    "path": "records/tintoretto.json"
+  },
+  {
+    "id": "titian",
+    "name": "Тициан Вечеллио",
+    "path": "records/titian.json"
+  },
+  {
+    "id": "tobias_verhaecht",
+    "name": "Тобиас Верхахт",
+    "path": "records/tobias_verhaecht.json"
+  },
+  {
+    "id": "toyen",
+    "name": "Тойен",
+    "path": "records/toyen.json"
+  },
+  {
+    "id": "thomas_de_keyser",
+    "name": "Томас де Кейзер",
+    "path": "records/thomas_de_keyser.json"
+  },
+  {
+    "id": "thomas_cole",
+    "name": "Томас Коул",
+    "path": "records/thomas_cole.json"
+  },
+  {
+    "id": "thomas_fearnley",
+    "name": "Томас Фернли",
+    "path": "records/thomas_fearnley.json"
+  },
+  {
+    "id": "thomas_ender",
+    "name": "Томас Эндер",
+    "path": "records/thomas_ender.json"
+  },
+  {
+    "id": "thorald_brendstrup",
+    "name": "Торальд Брендструп",
+    "path": "records/thorald_brendstrup.json"
+  },
+  {
+    "id": "thorvald_niss",
+    "name": "Торвальд Нисс",
+    "path": "records/thorvald_niss.json"
+  },
+  {
+    "id": "tensho_shubun",
+    "name": "Тэнсё Сюбун",
+    "path": "records/tensho_shubun.json"
+  },
+  {
+    "id": "tyko_sallinen",
+    "name": "Тюко Саллинен",
+    "path": "records/tyko_sallinen.json"
+  },
+  {
+    "id": "tyra_kleen",
+    "name": "Тюра Клеен",
+    "path": "records/tyra_kleen.json"
+  },
+  {
+    "id": "wu_daozi",
+    "name": "У Даоцзы",
+    "path": "records/wu_daozi.json"
+  },
+  {
+    "id": "ugolino_di_nerio",
+    "name": "Уголино ди Нерио",
+    "path": "records/ugolino_di_nerio.json"
+  },
+  {
+    "id": "blake",
+    "name": "Уильям Блейк",
+    "path": "records/blake.json"
+  },
+  {
+    "id": "william_turner",
+    "name": "Уильям Тёрнер",
+    "path": "records/william_turner.json"
+  },
+  {
+    "id": "william_holman_hunt",
+    "name": "Уильям Холман Хант",
+    "path": "records/william_holman_hunt.json"
+  },
+  {
+    "id": "olof_arborelius",
+    "name": "Улоф Арборелиус",
+    "path": "records/olof_arborelius.json"
+  },
+  {
+    "id": "ulrika_pasch",
+    "name": "Ульрика Фредрика Паш",
+    "path": "records/ulrika_pasch.json"
+  },
+  {
+    "id": "uno_troili",
+    "name": "Уно Троили",
+    "path": "records/uno_troili.json"
+  },
+  {
+    "id": "uemura_shoen",
+    "name": "Уэмура Сёэн",
+    "path": "records/uemura_shoen.json"
+  },
+  {
+    "id": "fanny_brate",
+    "name": "Фанни Брате",
+    "path": "records/fanny_brate.json"
+  },
+  {
     "id": "fanny_geefs",
     "name": "Фанни Гефс",
     "path": "records/fanny_geefs.json"
@@ -65,6 +265,11 @@
     "path": "records/ferdinand_engelmuller.json"
   },
   {
+    "id": "fernand_leger",
+    "name": "Фернан Леже",
+    "path": "records/fernand_leger.json"
+  },
+  {
     "id": "fidelia_bridges",
     "name": "Фиделия Бриджес",
     "path": "records/fidelia_bridges.json"
@@ -98,6 +303,11 @@
     "id": "florence_helena_mcgillivray",
     "name": "Флоренс Хелена Макгилливрей",
     "path": "records/florence_helena_mcgillivray.json"
+  },
+  {
+    "id": "florine_stettheimer",
+    "name": "Флорин Стеттхаймер",
+    "path": "records/florine_stettheimer.json"
   },
   {
     "id": "floris_van_dijck",
@@ -288,215 +498,5 @@
     "id": "fredrik_ahlstedt",
     "name": "Фредрик Альштедт",
     "path": "records/fredrik_ahlstedt.json"
-  },
-  {
-    "id": "fredric_westin",
-    "name": "Фредрик Вестин",
-    "path": "records/fredric_westin.json"
-  },
-  {
-    "id": "kahlo",
-    "name": "Фрида Кало",
-    "path": "records/kahlo.json"
-  },
-  {
-    "id": "friedrich_amerling",
-    "name": "Фридрих Амерлинг",
-    "path": "records/friedrich_amerling.json"
-  },
-  {
-    "id": "friedrich_gauermann",
-    "name": "Фридрих Гауэрман",
-    "path": "records/friedrich_gauermann.json"
-  },
-  {
-    "id": "friedrich_loos",
-    "name": "Фридрих Лоос",
-    "path": "records/friedrich_loos.json"
-  },
-  {
-    "id": "fritz_petzholdt",
-    "name": "Фриц Петцхольдт",
-    "path": "records/fritz_petzholdt.json"
-  },
-  {
-    "id": "fritz_syberg",
-    "name": "Фриц Сюберг",
-    "path": "records/fritz_syberg.json"
-  },
-  {
-    "id": "frits_thaulow",
-    "name": "Фриц Таулов",
-    "path": "records/frits_thaulow.json"
-  },
-  {
-    "id": "fritz_thomsen",
-    "name": "Фриц Томсен",
-    "path": "records/fritz_thomsen.json"
-  },
-  {
-    "id": "bacon",
-    "name": "Фрэнсис Бэкон",
-    "path": "records/bacon.json"
-  },
-  {
-    "id": "frances_hodgkins",
-    "name": "Фрэнсис Ходжкинс",
-    "path": "records/frances_hodgkins.json"
-  },
-  {
-    "id": "fujiwara_nobuzane",
-    "name": "Фудзивара Нобудзанэ",
-    "path": "records/fujiwara_nobuzane.json"
-  },
-  {
-    "id": "fujiwara_takanobu",
-    "name": "Фудзивара Таканобу",
-    "path": "records/fujiwara_takanobu.json"
-  },
-  {
-    "id": "halfdan_egedius",
-    "name": "Хальфдан Эгедиус",
-    "path": "records/halfdan_egedius.json"
-  },
-  {
-    "id": "hanna_pauli",
-    "name": "Ханна Паули",
-    "path": "records/hanna_pauli.json"
-  },
-  {
-    "id": "hans_andersen_brendekilde",
-    "name": "Ханс Андерсен Брендекилле",
-    "path": "records/hans_andersen_brendekilde.json"
-  },
-  {
-    "id": "hans_gude",
-    "name": "Ханс Гуде",
-    "path": "records/hans_gude.json"
-  },
-  {
-    "id": "hans_smidth",
-    "name": "Ханс Смит",
-    "path": "records/hans_smidth.json"
-  },
-  {
-    "id": "han_gan",
-    "name": "Хань Гань",
-    "path": "records/han_gan.json"
-  },
-  {
-    "id": "harald_slott_moller",
-    "name": "Харальд Слотт-Мёллер",
-    "path": "records/harald_slott_moller.json"
-  },
-  {
-    "id": "harald_sohlberg",
-    "name": "Харальд Сульберг",
-    "path": "records/harald_sohlberg.json"
-  },
-  {
-    "id": "harriet_backer",
-    "name": "Харриет Баккер",
-    "path": "records/harriet_backer.json"
-  },
-  {
-    "id": "hashimoto_gaho",
-    "name": "Хасимото Гахо",
-    "path": "records/hashimoto_gaho.json"
-  },
-  {
-    "id": "hasegawa_tohaku",
-    "name": "Хасэгава Тохаку",
-    "path": "records/hasegawa_tohaku.json"
-  },
-  {
-    "id": "helen_mcnicoll",
-    "name": "Хелен Макниколл",
-    "path": "records/helen_mcnicoll.json"
-  },
-  {
-    "id": "helena_westermarck",
-    "name": "Хелена Вестермарк",
-    "path": "records/helena_westermarck.json"
-  },
-  {
-    "id": "helene_schjerfbeck",
-    "name": "Хелена Шерфбек",
-    "path": "records/helene_schjerfbeck.json"
-  },
-  {
-    "id": "helmer_osslund",
-    "name": "Хельмер Осслунд",
-    "path": "records/helmer_osslund.json"
-  },
-  {
-    "id": "hendrick_avercamp",
-    "name": "Хендрик Аверкамп",
-    "path": "records/hendrick_avercamp.json"
-  },
-  {
-    "id": "hendrick_van_steenwyck_the_younger",
-    "name": "Хендрик ван Стенвейк Младший",
-    "path": "records/hendrick_van_steenwyck_the_younger.json"
-  },
-  {
-    "id": "hendrick_van_steenwyck_the_elder",
-    "name": "Хендрик ван Стенвейк Старший",
-    "path": "records/hendrick_van_steenwyck_the_elder.json"
-  },
-  {
-    "id": "hendrick_goltzius",
-    "name": "Хендрик Гольциус",
-    "path": "records/hendrick_goltzius.json"
-  },
-  {
-    "id": "hendrick_dubbels",
-    "name": "Хендрик Дюббелс",
-    "path": "records/hendrick_dubbels.json"
-  },
-  {
-    "id": "hendrick_martensz_sorgh",
-    "name": "Хендрик Мартенс Сорг",
-    "path": "records/hendrick_martensz_sorgh.json"
-  },
-  {
-    "id": "hendrick_ter_brugghen",
-    "name": "Хендрик тер Брюгген",
-    "path": "records/hendrick_ter_brugghen.json"
-  },
-  {
-    "id": "herman_van_swanevelt",
-    "name": "Херман ван Сваневелт",
-    "path": "records/herman_van_swanevelt.json"
-  },
-  {
-    "id": "herman_norrman",
-    "name": "Херман Норрман",
-    "path": "records/herman_norrman.json"
-  },
-  {
-    "id": "herman_saftleven",
-    "name": "Херман Сафтлевен",
-    "path": "records/herman_saftleven.json"
-  },
-  {
-    "id": "herri_met_de_bles",
-    "name": "Херри мет де Блес",
-    "path": "records/herri_met_de_bles.json"
-  },
-  {
-    "id": "hildegard_thorell",
-    "name": "Хильдегард Торелль",
-    "path": "records/hildegard_thorell.json"
-  },
-  {
-    "id": "hilma_af_klint",
-    "name": "Хильма аф Клинт",
-    "path": "records/hilma_af_klint.json"
-  },
-  {
-    "id": "holger_drachmann",
-    "name": "Хольгер Дракман",
-    "path": "records/holger_drachmann.json"
   }
 ]

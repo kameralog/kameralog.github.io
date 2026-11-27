@@ -1,0 +1,35 @@
+{
+  "id": "grace_cossington_smith",
+  "name": "Грейс Коссингтон Смит",
+  "latin": "Grace Cossington Smith",
+  "life": "1892–1984",
+  "tag": "Австралия · межвоенный модернизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Грейс Коссингтон Смит (1892–1984). Австралия · межвоенный модернизм."
+    ],
+    "technique": [
+      "В опорной работе «Мост: изгиб» (1930) использованы материалы: картон, темпера."
+    ],
+    "innovation": "Смит выбирает незавершённый мост: строительство видно в самой конструкции картины, а не только следует из её названия.",
+    "caution": "Это строящийся мост через гавань Сиднея. Не путать с The curve of the bridge 1928–1929 годов из собрания Art Gallery of New South Wales.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/explore/collection/work/3007/"
+    },
+    {
+      "title": "Биография: National Gallery of Victoria",
+      "url": "https://www.ngv.vic.gov.au/explore/collection/artist/530/"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

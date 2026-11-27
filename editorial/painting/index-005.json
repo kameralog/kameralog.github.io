@@ -1,5 +1,85 @@
 [
   {
+    "id": "carl_fredrik_kiorboe",
+    "name": "Карл Фредрик Кьёрбу",
+    "path": "records/carl_fredrik_kiorboe.json"
+  },
+  {
+    "id": "carl_fredrik_von_breda",
+    "name": "Карл Фредрик фон Бреда",
+    "path": "records/carl_fredrik_von_breda.json"
+  },
+  {
+    "id": "carl_fredrik_hill",
+    "name": "Карл Фредрик Хилл",
+    "path": "records/carl_fredrik_hill.json"
+  },
+  {
+    "id": "carl_holsoe",
+    "name": "Карл Хольсёе",
+    "path": "records/carl_holsoe.json"
+  },
+  {
+    "id": "carl_spitzweg",
+    "name": "Карл Шпицвег",
+    "path": "records/carl_spitzweg.json"
+  },
+  {
+    "id": "carl_johansson",
+    "name": "Карл Юханссон",
+    "path": "records/carl_johansson.json"
+  },
+  {
+    "id": "karlis_padegs",
+    "name": "Карлис Падегс",
+    "path": "records/karlis_padegs.json"
+  },
+  {
+    "id": "carlo_dolci",
+    "name": "Карло Дольчи",
+    "path": "records/carlo_dolci.json"
+  },
+  {
+    "id": "carlo_crivelli",
+    "name": "Карло Кривелли",
+    "path": "records/carlo_crivelli.json"
+  },
+  {
+    "id": "carlo_maratta",
+    "name": "Карло Маратта",
+    "path": "records/carlo_maratta.json"
+  },
+  {
+    "id": "carlo_saraceni",
+    "name": "Карло Сарачени",
+    "path": "records/carlo_saraceni.json"
+  },
+  {
+    "id": "carlo_cignani",
+    "name": "Карло Чиньяни",
+    "path": "records/carlo_cignani.json"
+  },
+  {
+    "id": "carlos_enriquez",
+    "name": "Карлос Энрикес",
+    "path": "records/carlos_enriquez.json"
+  },
+  {
+    "id": "karoly_kernstok",
+    "name": "Карой Керншток",
+    "path": "records/karoly_kernstok.json"
+  },
+  {
+    "id": "karoly_lotz",
+    "name": "Карой Лотц",
+    "path": "records/karoly_lotz.json"
+  },
+  {
+    "id": "karoly_marko_the_elder",
+    "name": "Карой Марко Старший",
+    "path": "records/karoly_marko_the_elder.json"
+  },
+  {
     "id": "karoly_patko",
     "name": "Карой Патко",
     "path": "records/karoly_patko.json"
@@ -68,6 +148,11 @@
     "id": "kim_hongdo",
     "name": "Ким Хондо",
     "path": "records/kim_hongdo.json"
+  },
+  {
+    "id": "kishida_ryusei",
+    "name": "Кисида Рюсэй",
+    "path": "records/kishida_ryusei.json"
   },
   {
     "id": "kitty_kielland",
@@ -370,6 +455,11 @@
     "path": "records/lilly_martin_spencer.json"
   },
   {
+    "id": "lois_mailou_jones",
+    "name": "Лоис Майлу Джонс",
+    "path": "records/lois_mailou_jones.json"
+  },
+  {
     "id": "laura_muntz_lyall",
     "name": "Лора Мунц Лайалл",
     "path": "records/laura_muntz_lyall.json"
@@ -408,95 +498,5 @@
     "id": "lorenzo_lotto",
     "name": "Лоренцо Лотто",
     "path": "records/lorenzo_lotto.json"
-  },
-  {
-    "id": "lorenzo_monaco",
-    "name": "Лоренцо Монако",
-    "path": "records/lorenzo_monaco.json"
-  },
-  {
-    "id": "ludovico_cardi",
-    "name": "Лудовико Карди",
-    "path": "records/ludovico_cardi.json"
-  },
-  {
-    "id": "louis_gurlitt",
-    "name": "Луи Гурлитт",
-    "path": "records/louis_gurlitt.json"
-  },
-  {
-    "id": "louis_jean_desprez",
-    "name": "Луи Жан Депре",
-    "path": "records/louis_jean_desprez.json"
-  },
-  {
-    "id": "louise_abbema",
-    "name": "Луиза Аббема",
-    "path": "records/louise_abbema.json"
-  },
-  {
-    "id": "louise_de_hem",
-    "name": "Луиза де Хем",
-    "path": "records/louise_de_hem.json"
-  },
-  {
-    "id": "louise_jopling",
-    "name": "Луиза Джоплинг",
-    "path": "records/louise_jopling.json"
-  },
-  {
-    "id": "louise_catherine_breslau",
-    "name": "Луиза Катрин Бреслау",
-    "path": "records/louise_catherine_breslau.json"
-  },
-  {
-    "id": "louise_moillon",
-    "name": "Луиза Муайон",
-    "path": "records/louise_moillon.json"
-  },
-  {
-    "id": "louise_rayner",
-    "name": "Луиза Рейнер",
-    "path": "records/louise_rayner.json"
-  },
-  {
-    "id": "louise_heger",
-    "name": "Луиза Эгер",
-    "path": "records/louise_heger.json"
-  },
-  {
-    "id": "louisa_anne_meredith",
-    "name": "Луиза Энн Мередит",
-    "path": "records/louisa_anne_meredith.json"
-  },
-  {
-    "id": "luca_giordano",
-    "name": "Лука Джордано",
-    "path": "records/luca_giordano.json"
-  },
-  {
-    "id": "luca_cambiaso",
-    "name": "Лука Камбьязо",
-    "path": "records/luca_cambiaso.json"
-  },
-  {
-    "id": "luca_signorelli",
-    "name": "Лука Синьорелли",
-    "path": "records/luca_signorelli.json"
-  },
-  {
-    "id": "lucas_van_leyden",
-    "name": "Лукас ван Лейден",
-    "path": "records/lucas_van_leyden.json"
-  },
-  {
-    "id": "lucas_cranach_the_elder",
-    "name": "Лукас Кранах Старший",
-    "path": "records/lucas_cranach_the_elder.json"
-  },
-  {
-    "id": "ludvig_karsten",
-    "name": "Людвиг Карстен",
-    "path": "records/ludvig_karsten.json"
   }
 ]

@@ -1,0 +1,31 @@
+{
+  "id": "agnes_pelton",
+  "name": "Агнес Пелтон",
+  "latin": "Agnes Pelton",
+  "life": "1881–1961",
+  "tag": "США · абстрактная живопись",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Агнес Пелтон (1881–1961). США · абстрактная живопись."
+    ],
+    "technique": [
+      "В опорной работе «Морское превращение» (1931) использованы материалы: холст, масло."
+    ],
+    "innovation": "Проследи движение форм и цвета, не пытаясь сначала разложить изображение на узнаваемые предметы.",
+    "caution": "Номер объекта в коллекции Whitney: 99.64.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Whitney Museum of American Art",
+      "url": "https://whitney.org/collection/works/11274"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}

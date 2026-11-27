@@ -1,0 +1,39 @@
+{
+  "id": "marianne_von_werefkin",
+  "name": "Марианна Верёвкина",
+  "latin": "Marianne von Werefkin",
+  "life": "1860–1938",
+  "tag": "Россия и Германия · экспрессионизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Марианна Верёвкина (1860–1938). Россия и Германия · экспрессионизм."
+    ],
+    "technique": [
+      "В опорной работе «В ночи» (1910) использованы материалы: темпера на бумаге, наклеенной на картон."
+    ],
+    "innovation": "Сравни ритм пустых скамей и фигур в дверях: что остаётся от представления после ухода публики?",
+    "caution": "На картине показана улица после представления, а не само представление.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Музейный объект и репродукция CC0: Ленбаххаус, FVL 41",
+      "url": "https://www.lenbachhaus.de/en/digital/collection-online/detail/in-die-nacht-hinein-30036494"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting163:marianne_von_werefkin:001",
+      "title": "В ночи",
+      "date": "1910",
+      "museum": "Ленбаххаус",
+      "source": "https://www.lenbachhaus.de/en/digital/collection-online/detail/in-die-nacht-hinein-30036494"
+    }
+  ],
+  "pendingWorksCount": 0
+}

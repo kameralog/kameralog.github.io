@@ -1,0 +1,31 @@
+{
+  "id": "maria_blanchard",
+  "name": "Мария Бланшар",
+  "latin": "María Blanchard",
+  "life": "1881–1932",
+  "tag": "Испания и Франция · кубизм",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-163.js",
+  "existing": {
+    "bio": [
+      "Мария Бланшар (1881–1932). Испания и Франция · кубизм."
+    ],
+    "technique": [
+      "В опорной работе «Кубистическая композиция» (1916–1919) использованы материалы: холст, масло и коллаж."
+    ],
+    "innovation": "Сравни фрагменты, которые предлагают узнать предмет, и участки, работающие как самостоятельные плоскости.",
+    "caution": "Сохраняем музейный диапазон дат и различаем живопись и коллаж в технике работы.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Опорное произведение (без встроенной репродукции): Музей королевы Софии",
+      "url": "https://www.museoreinasofia.es/en/collection/artwork/composicion-cubista-cubist-composition"
+    }
+  ],
+  "works": [],
+  "pendingWorksCount": 1
+}
