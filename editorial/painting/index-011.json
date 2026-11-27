@@ -1,5 +1,105 @@
 [
   {
+    "id": "asher_brown_durand",
+    "name": "Эшер Браун Дюранд",
+    "path": "records/asher_brown_durand.json"
+  },
+  {
+    "id": "eero_jarnefelt",
+    "name": "Ээро Ярнефельт",
+    "path": "records/eero_jarnefelt.json"
+  },
+  {
+    "id": "hubert_robert",
+    "name": "Юбер Робер",
+    "path": "records/hubert_robert.json"
+  },
+  {
+    "id": "judith_leyster",
+    "name": "Юдит Лейстер",
+    "path": "records/judith_leyster.json"
+  },
+  {
+    "id": "julius_kronberg",
+    "name": "Юлиус Кронберг",
+    "path": "records/julius_kronberg.json"
+  },
+  {
+    "id": "julius_marak",
+    "name": "Юлиус Маржак",
+    "path": "records/julius_marak.json"
+  },
+  {
+    "id": "julius_paulsen",
+    "name": "Юлиус Паульсен",
+    "path": "records/julius_paulsen.json"
+  },
+  {
+    "id": "julius_exner",
+    "name": "Юлиус Экснер",
+    "path": "records/julius_exner.json"
+  },
+  {
+    "id": "julia_beck",
+    "name": "Юлия Бек",
+    "path": "records/julia_beck.json"
+  },
+  {
+    "id": "yrjo_ollila",
+    "name": "Юрьё Оллила",
+    "path": "records/yrjo_ollila.json"
+  },
+  {
+    "id": "johan_pasch",
+    "name": "Юхан Паш",
+    "path": "records/johan_pasch.json"
+  },
+  {
+    "id": "johan_henrik_scheffel",
+    "name": "Юхан Хенрик Схеффель",
+    "path": "records/johan_henrik_scheffel.json"
+  },
+  {
+    "id": "johan_erik_bolinder",
+    "name": "Юхан Эрик Болиндер",
+    "path": "records/johan_erik_bolinder.json"
+  },
+  {
+    "id": "juho_makela",
+    "name": "Юхо Мякеля",
+    "path": "records/juho_makela.json"
+  },
+  {
+    "id": "juho_rissanen",
+    "name": "Юхо Риссанен",
+    "path": "records/juho_rissanen.json"
+  },
+  {
+    "id": "jazeps_grosvalds",
+    "name": "Язепс Гросвалдс",
+    "path": "records/jazeps_grosvalds.json"
+  },
+  {
+    "id": "jakob_bjorck",
+    "name": "Якоб Бьёрк",
+    "path": "records/jakob_bjorck.json"
+  },
+  {
+    "id": "jacob_van_ruisdael",
+    "name": "Якоб ван Рёйсдал",
+    "path": "records/jacob_van_ruisdael.json"
+  },
+  {
+    "id": "jacob_duck",
+    "name": "Якоб Дюк",
+    "path": "records/jacob_duck.json"
+  },
+  {
+    "id": "jacob_cornelisz_van_oostsanen",
+    "name": "Якоб Корнелис ван Остсанен",
+    "path": "records/jacob_cornelisz_van_oostsanen.json"
+  },
+  {
     "id": "jacob_ochtervelt",
     "name": "Якоб Охтервелт",
     "path": "records/jacob_ochtervelt.json"

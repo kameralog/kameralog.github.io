@@ -1,0 +1,43 @@
+{
+  "id": "pehr_hillestrom",
+  "name": "Пер Хиллестрём",
+  "latin": "Pehr Hilleström",
+  "life": "1732–1816",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Пер Хиллестрём (1732–1816). Опорная работа: «Чтение во дворце Дроттнингхольм», 1779; холст, масло, 74,5 × 117 см, NMDrh 751."
+    ],
+    "technique": [
+      "«Чтение во дворце Дроттнингхольм», 1779; холст, масло, 74,5 × 117 см, NMDrh 751"
+    ],
+    "innovation": "Как расположение фигур превращает чтение в коллективное занятие? Сопоставить сцену во дворце с официальными портретами этого же выпуска.",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/35231/"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Pehr_Hillestr%C3%B6m_d.%C3%A4._-_Reading_at_Drottningholm_Palace_-_NMDrh_751_-_Nationalmuseum.jpg"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_103290708",
+      "title": "Чтение во дворце Дроттнингхольм",
+      "date": "1779",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/35231/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

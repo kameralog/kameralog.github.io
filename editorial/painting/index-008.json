@@ -1,5 +1,75 @@
 [
   {
+    "id": "pietro_longhi",
+    "name": "Пьетро Лонги",
+    "path": "records/pietro_longhi.json"
+  },
+  {
+    "id": "pietro_perugino",
+    "name": "Пьетро Перуджино",
+    "path": "records/pietro_perugino.json"
+  },
+  {
+    "id": "pietro_rotari",
+    "name": "Пьетро Ротари",
+    "path": "records/pietro_rotari.json"
+  },
+  {
+    "id": "petras_kalpokas",
+    "name": "Пятрас Калпокас",
+    "path": "records/petras_kalpokas.json"
+  },
+  {
+    "id": "raphael",
+    "name": "Рафаэль Санти",
+    "path": "records/raphael.json"
+  },
+  {
+    "id": "rachel_ruysch",
+    "name": "Рахел Рюйш",
+    "path": "records/rachel_ruysch.json"
+  },
+  {
+    "id": "rebecca_solomon",
+    "name": "Ребекка Соломон",
+    "path": "records/rebecca_solomon.json"
+  },
+  {
+    "id": "ryozen",
+    "name": "Рёдзэн",
+    "path": "records/ryozen.json"
+  },
+  {
+    "id": "reinier_nooms",
+    "name": "Рейнир Номс",
+    "path": "records/reinier_nooms.json"
+  },
+  {
+    "id": "reinhold_norstedt",
+    "name": "Рейнхольд Норстедт",
+    "path": "records/reinhold_norstedt.json"
+  },
+  {
+    "id": "rembrandt",
+    "name": "Рембрандт ван Рейн",
+    "path": "records/rembrandt.json"
+  },
+  {
+    "id": "magritte",
+    "name": "Рене Магритт",
+    "path": "records/magritte.json"
+  },
+  {
+    "id": "richard_bergh",
+    "name": "Рихард Берг",
+    "path": "records/richard_bergh.json"
+  },
+  {
+    "id": "richard_gerstl",
+    "name": "Рихард Герстль",
+    "path": "records/richard_gerstl.json"
+  },
+  {
     "id": "robert_campin",
     "name": "Робер Кампен",
     "path": "records/robert_campin.json"
@@ -415,6 +485,11 @@
     "path": "records/olof_arborelius.json"
   },
   {
+    "id": "ulrika_pasch",
+    "name": "Ульрика Фредрика Паш",
+    "path": "records/ulrika_pasch.json"
+  },
+  {
     "id": "uno_troili",
     "name": "Уно Троили",
     "path": "records/uno_troili.json"
@@ -423,80 +498,5 @@
     "id": "fanny_brate",
     "name": "Фанни Брате",
     "path": "records/fanny_brate.json"
-  },
-  {
-    "id": "fanny_geefs",
-    "name": "Фанни Гефс",
-    "path": "records/fanny_geefs.json"
-  },
-  {
-    "id": "fanny_churberg",
-    "name": "Фанни Чурберг",
-    "path": "records/fanny_churberg.json"
-  },
-  {
-    "id": "fan_kuan",
-    "name": "Фань Куань",
-    "path": "records/fan_kuan.json"
-  },
-  {
-    "id": "fede_galizia",
-    "name": "Феде Галиция",
-    "path": "records/fede_galizia.json"
-  },
-  {
-    "id": "felix_albrecht_harta",
-    "name": "Феликс Альбрехт Харта",
-    "path": "records/felix_albrecht_harta.json"
-  },
-  {
-    "id": "felix_vallotton",
-    "name": "Феликс Валлоттон",
-    "path": "records/felix_vallotton.json"
-  },
-  {
-    "id": "theophanes_the_greek",
-    "name": "Феофан Грек",
-    "path": "records/theophanes_the_greek.json"
-  },
-  {
-    "id": "ferdinand_bol",
-    "name": "Фердинанд Бол",
-    "path": "records/ferdinand_bol.json"
-  },
-  {
-    "id": "ferdinand_georg_waldmuller",
-    "name": "Фердинанд Георг Вальдмюллер",
-    "path": "records/ferdinand_georg_waldmuller.json"
-  },
-  {
-    "id": "ferdinand_fagerlin",
-    "name": "Фердинанд Фагерлин",
-    "path": "records/ferdinand_fagerlin.json"
-  },
-  {
-    "id": "ferdinand_von_wright",
-    "name": "Фердинанд фон Вригт",
-    "path": "records/ferdinand_von_wright.json"
-  },
-  {
-    "id": "ferdinand_hodler",
-    "name": "Фердинанд Ходлер",
-    "path": "records/ferdinand_hodler.json"
-  },
-  {
-    "id": "ferdinand_engelmuller",
-    "name": "Фердинанд Энгельмюллер",
-    "path": "records/ferdinand_engelmuller.json"
-  },
-  {
-    "id": "fidelia_bridges",
-    "name": "Фиделия Бриджес",
-    "path": "records/fidelia_bridges.json"
-  },
-  {
-    "id": "philippe_de_champaigne",
-    "name": "Филипп де Шампень",
-    "path": "records/philippe_de_champaigne.json"
   }
 ]

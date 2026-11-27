@@ -1,0 +1,47 @@
+{
+  "id": "johan_pasch",
+  "name": "Юхан Паш",
+  "latin": "Johan Pasch",
+  "life": "1706–1769",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Юхан Паш (1706–1769). Опорная работа: «Обезьяны перед домом губернатора в Стокгольме», ок. 1738, 18 × 23,5 см, NM 4677."
+    ],
+    "technique": [
+      "«Обезьяны перед домом губернатора в Стокгольме», ок. 1738, 18 × 23,5 см, NM 4677"
+    ],
+    "innovation": "По музейному описанию, изображено рождественское представление, где дети нарядились обезьянами. Не описывать сцену как изображение дрессированных животных.",
+    "caution": "Автор указан по паспорту файла, переданного Nationalmuseum на Commons; в открытой английской карточке предмета поле автора не заполнено.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "предмет",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/21727/"
+    },
+    {
+      "title": "музейная запись художника",
+      "url": "https://collection.nationalmuseum.se/en/artists/artist/8210/"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Monkeys_Acting_in_front_of_the_Governor%27s_House,_Stockholm_(Johan_Pasch_d.%C3%A4.)_-_Nationalmuseum_-_21727.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52130390",
+      "title": "Обезьяны перед домом губернатора в Стокгольме",
+      "date": "ок. 1738",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/21727/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

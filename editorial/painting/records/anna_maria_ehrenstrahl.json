@@ -1,0 +1,47 @@
+{
+  "id": "anna_maria_ehrenstrahl",
+  "name": "Анна Мария Эренстраль",
+  "latin": "Anna Maria Ehrenstrahl",
+  "life": "1666–1729",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Анна Мария Эренстраль (1666–1729). Опорная работа: «Карл XII Шведский», 1684; холст, масло, 36,5 × 48 см, NMDrh 522."
+    ],
+    "technique": [
+      "«Карл XII Шведский», 1684; холст, масло, 36,5 × 48 см, NMDrh 522"
+    ],
+    "innovation": "1682–1718 в названии обозначает годы жизни модели, а не период работы над картиной. Отличать автора от Давида Клёкера Эренстраля, находящегося в том же пакете.",
+    "caution": "1682–1718 — годы жизни Карла XII, а 1684 — дата картины.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/157625/"
+    },
+    {
+      "title": "паспорт файла",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_XII_of_Sweden_(1682%E2%80%931718)_(Anna_Maria_Ehrenstrahl)_-_Nationalmuseum_-_157625.tif?uselang=fr"
+    },
+    {
+      "title": "Паспорт репродукции: Cecilia Heisser / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Charles_XII_of_Sweden_(1682%E2%80%931718)_(Anna_Maria_Ehrenstrahl)_-_Nationalmuseum_-_157625.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52116855",
+      "title": "Карл XII Шведский",
+      "date": "1684",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/157625/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

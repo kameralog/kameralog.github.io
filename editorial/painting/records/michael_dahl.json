@@ -1,0 +1,47 @@
+{
+  "id": "michael_dahl",
+  "name": "Майкл Даль Старший",
+  "latin": "Michael Dahl the Elder",
+  "life": "1659–1743",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Майкл Даль Старший (1659–1743). Опорная работа: «Франсуаза Лейонкрона», ок. 1700; холст, масло, 128,5 × 107,5 см, NM 2744."
+    ],
+    "technique": [
+      "«Франсуаза Лейонкрона», ок. 1700; холст, масло, 128,5 × 107,5 см, NM 2744"
+    ],
+    "innovation": "Как масштаб фигуры и окружение подсказывают статус портретируемой?",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/19803/"
+    },
+    {
+      "title": "имя файла",
+      "url": "https://www.wikidata.org/wiki/Q18599487"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Mrs_Fran%C3%A7oise_Leijoncrona_(Michael_Dahl_d.%C3%A4.)_-_Nationalmuseum_-_19803.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52124805",
+      "title": "Франсуаза Лейонкрона",
+      "date": "ок. 1700",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/19803/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

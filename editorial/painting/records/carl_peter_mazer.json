@@ -1,0 +1,51 @@
+{
+  "id": "carl_peter_mazer",
+  "name": "Карл Петер Мазер",
+  "latin": "Carl Peter Mazér",
+  "life": "1807–1884",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Карл Петер Мазер (1807–1884). Опорная работа: «Китайский торговец в Кяхте», 1851, GKM 2136."
+    ],
+    "technique": [
+      "«Китайский торговец в Кяхте», 1851, GKM 2136"
+    ],
+    "innovation": "Какие детали интерьера и одежды помогают понять, где происходит сцена? Имя торговца в паспорте файла не указано.",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "связка с инвентарём",
+      "url": "https://www.wikidata.org/wiki/Q131144705"
+    },
+    {
+      "title": "файлы, переданные музеем Гётеборга",
+      "url": "https://commons.wikimedia.org/wiki/Category:Media_contributed_by_G%C3%B6teborgs_konstmuseum:_2021-10"
+    },
+    {
+      "title": "Паспорт репродукции: Göteborgs konstmuseum (Gothenburg Museum of Art). Photo: Hossein Sehatlou",
+      "url": "https://commons.wikimedia.org/wiki/File:Chinese_Trader_in_Kyakhta_(Russia)_(Carl_Peter_Mazer)_-_Gothenburg_Museum_of_Art_-_GKM_2136.tif"
+    },
+    {
+      "title": "Лицензия репродукции: CC BY 4.0",
+      "url": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_112970455",
+      "title": "Китайский торговец в Кяхте",
+      "date": "1851",
+      "museum": "Гётеборгский художественный музей",
+      "source": "https://www.wikidata.org/wiki/Q131144705"
+    }
+  ],
+  "pendingWorksCount": 0
+}

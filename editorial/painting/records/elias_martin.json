@@ -1,0 +1,43 @@
+{
+  "id": "elias_martin",
+  "name": "Элиас Мартин",
+  "latin": "Elias Martin",
+  "life": "1739–1818",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Элиас Мартин (1739–1818). Опорная работа: «Вид Стокгольма», дата не указана; холст, масло, 47 × 76 см, NM 1470."
+    ],
+    "technique": [
+      "«Вид Стокгольма», дата не указана; холст, масло, 47 × 76 см, NM 1470"
+    ],
+    "innovation": "Мартин учился у Жозефа Верне; сравнить, как городской вид организован как пейзаж: что отдано зданиям, воде и небу?",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/18473/"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:View_of_Stockholm_(Elias_Martin)_-_Nationalmuseum_-_18473.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52132192",
+      "title": "Вид Стокгольма",
+      "date": "дата не указана",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/18473/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

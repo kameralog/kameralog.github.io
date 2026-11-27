@@ -1,5 +1,25 @@
 [
   {
+    "id": "giovanna_garzoni",
+    "name": "Джованна Гарцони",
+    "path": "records/giovanna_garzoni.json"
+  },
+  {
+    "id": "giovanni_ambrogio_de_predis",
+    "name": "Джованни Амброджо де Предис",
+    "path": "records/giovanni_ambrogio_de_predis.json"
+  },
+  {
+    "id": "giovanni_andrea_de_ferrari",
+    "name": "Джованни Андреа де Феррари",
+    "path": "records/giovanni_andrea_de_ferrari.json"
+  },
+  {
+    "id": "giovanni_antonio_boltraffio",
+    "name": "Джованни Антонио Больтраффио",
+    "path": "records/giovanni_antonio_boltraffio.json"
+  },
+  {
     "id": "giovanni_antonio_pellegrini",
     "name": "Джованни Антонио Пеллегрини",
     "path": "records/giovanni_antonio_pellegrini.json"
@@ -478,25 +498,5 @@
     "id": "aivazovsky",
     "name": "Иван Айвазовский",
     "path": "records/aivazovsky.json"
-  },
-  {
-    "id": "shishkin",
-    "name": "Иван Шишкин",
-    "path": "records/shishkin.json"
-  },
-  {
-    "id": "bosch",
-    "name": "Иероним Босх",
-    "path": "records/bosch.json"
-  },
-  {
-    "id": "ike_taiga",
-    "name": "Икэ Тайга",
-    "path": "records/ike_taiga.json"
-  },
-  {
-    "id": "repin",
-    "name": "Илья Репин",
-    "path": "records/repin.json"
   }
 ]

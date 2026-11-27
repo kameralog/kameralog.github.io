@@ -1,0 +1,43 @@
+{
+  "id": "olof_arenius",
+  "name": "Олоф Арениус",
+  "latin": "Olof Arenius",
+  "life": "1700–1766",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Олоф Арениус (1700–1766). Опорная работа: «Карл Густаф Тессин», подписано 1750; холст, масло, 80 × 64 см, NMGrh 1440."
+    ],
+    "technique": [
+      "«Карл Густаф Тессин», подписано 1750; холст, масло, 80 × 64 см, NMGrh 1440"
+    ],
+    "innovation": "Здесь тот же человек, что у Лундберга и Бьёрка, но более ранний самостоятельный портрет. Что сохраняется в образе Тессина, а что меняется от версии к версии?",
+    "caution": "NMGrh 1440 — отдельный портрет Тессина, не версия Лундберга и не копия Бьёрка.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/16109/"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Tessin,_1695-1770_(Olof_Arenius)_-_Nationalmuseum_-_16109.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52115881",
+      "title": "Карл Густаф Тессин",
+      "date": "подписано 1750",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/16109/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

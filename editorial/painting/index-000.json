@@ -425,6 +425,11 @@
     "path": "records/anna_lea_merritt.json"
   },
   {
+    "id": "anna_maria_ehrenstrahl",
+    "name": "Анна Мария Эренстраль",
+    "path": "records/anna_maria_ehrenstrahl.json"
+  },
+  {
     "id": "anna_munthe_norstedt",
     "name": "Анна Мунте-Норстедт",
     "path": "records/anna_munthe_norstedt.json"
@@ -493,10 +498,5 @@
     "id": "antanas_zmuidzinavicius",
     "name": "Антанас Жмуйдзинавичюс",
     "path": "records/antanas_zmuidzinavicius.json"
-  },
-  {
-    "id": "anton_domenico_gabbiani",
-    "name": "Антон Доменико Габбиани",
-    "path": "records/anton_domenico_gabbiani.json"
   }
 ]

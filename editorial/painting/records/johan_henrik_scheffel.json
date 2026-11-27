@@ -1,0 +1,43 @@
+{
+  "id": "johan_henrik_scheffel",
+  "name": "Юхан Хенрик Схеффель",
+  "latin": "Johan Henrik Scheffel",
+  "life": "1690–1781",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Юхан Хенрик Схеффель (1690–1781). Опорная работа: «Фабиан Вреде аф Элимя Младший», дата не указана; холст, масло, 79 × 65 см, NMGrh 1515."
+    ],
+    "technique": [
+      "«Фабиан Вреде аф Элимя Младший», дата не указана; холст, масло, 79 × 65 см, NMGrh 1515"
+    ],
+    "innovation": "Сравни, как в этом портрете показан ранг модели и как это сделано в парадных портретах того же периода. Музей указывает автора с оговоркой об атрибуции.",
+    "caution": "Nationalmuseum приписывает портрет NMGrh 1515 Схеффелю. Авторство не установлено; работа не предназначена для вопроса с однозначным ответом об авторе.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/16195/"
+    },
+    {
+      "title": "Паспорт репродукции: Anna Danielsson / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Fabian_Wrede_af_Elim%C3%A4_d.y.,_1694-1768_(Johan_Henrik_Scheffel)_-_Nationalmuseum_-_16195.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52116497",
+      "title": "Фабиан Вреде аф Элимя Младший",
+      "date": "дата не указана",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/16195/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

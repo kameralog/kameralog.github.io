@@ -1,0 +1,43 @@
+{
+  "id": "louis_jean_desprez",
+  "name": "Луи Жан Депре",
+  "latin": "Louis Jean Desprez",
+  "life": "1743–1804",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Луи Жан Депре (1743–1804). Опорная работа: «Шведский флагман „Густав III“ после Гогландского сражения 1788 года», подписано 1794; холст, масло, 359 × 422 см, NMRbg 1."
+    ],
+    "technique": [
+      "«Шведский флагман „Густав III“ после Гогландского сражения 1788 года», подписано 1794; холст, масло, 359 × 422 см, NMRbg 1"
+    ],
+    "innovation": "Музей фиксирует заказ Густава III. Год сражения не датирует полотно; для русской подписи использовать название музейного предмета, а не заголовок файла La Victoire d´Hogland.",
+    "caution": "1788 — год сражения, 1794 — дата подписи художника.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/73746/"
+    },
+    {
+      "title": "Паспорт репродукции: Erik Cornelius / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Victoire_d%C2%B4Hogland_(Louis_Jean_Desprez)_-_Nationalmuseum_-_73746.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_64094529",
+      "title": "Шведский флагман „Густав III“ после Гогландского сражения 1788 года",
+      "date": "подписано 1794",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/73746/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

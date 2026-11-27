@@ -1,5 +1,10 @@
 [
   {
+    "id": "anton_domenico_gabbiani",
+    "name": "Антон Доменико Габбиани",
+    "path": "records/anton_domenico_gabbiani.json"
+  },
+  {
     "id": "anton_kolig",
     "name": "Антон Колиг",
     "path": "records/anton_kolig.json"
@@ -493,10 +498,5 @@
     "id": "viktor_madarasz",
     "name": "Виктор Мадарас",
     "path": "records/viktor_madarasz.json"
-  },
-  {
-    "id": "willem_van_de_velde_the_younger",
-    "name": "Виллем ван де Велде Младший",
-    "path": "records/willem_van_de_velde_the_younger.json"
   }
 ]

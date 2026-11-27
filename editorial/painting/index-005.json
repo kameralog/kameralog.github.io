@@ -1,5 +1,40 @@
 [
   {
+    "id": "karoly_patko",
+    "name": "Карой Патко",
+    "path": "records/karoly_patko.json"
+  },
+  {
+    "id": "karoly_ferenczy",
+    "name": "Карой Ференци",
+    "path": "records/karoly_ferenczy.json"
+  },
+  {
+    "id": "caroline_bardua",
+    "name": "Каролина Бардуа",
+    "path": "records/caroline_bardua.json"
+  },
+  {
+    "id": "carolino_da_viterbo",
+    "name": "Каролино да Витербо",
+    "path": "records/carolino_da_viterbo.json"
+  },
+  {
+    "id": "caspar_david_friedrich",
+    "name": "Каспар Давид Фридрих",
+    "path": "records/caspar_david_friedrich.json"
+  },
+  {
+    "id": "catharina_van_hemessen",
+    "name": "Катарина ван Хемессен",
+    "path": "records/catharina_van_hemessen.json"
+  },
+  {
+    "id": "caterino_veneziano",
+    "name": "Катерино Венециано",
+    "path": "records/caterino_veneziano.json"
+  },
+  {
     "id": "quinten_massys",
     "name": "Квентин Массейс",
     "path": "records/quinten_massys.json"
@@ -345,6 +380,16 @@
     "path": "records/laurent_de_la_hyre.json"
   },
   {
+    "id": "lorens_pasch_dy",
+    "name": "Лоренс Паш Младший",
+    "path": "records/lorens_pasch_dy.json"
+  },
+  {
+    "id": "lorens_pasch_da",
+    "name": "Лоренс Паш Старший",
+    "path": "records/lorens_pasch_da.json"
+  },
+  {
     "id": "lorenzo_di_credi",
     "name": "Лоренцо ди Креди",
     "path": "records/lorenzo_di_credi.json"
@@ -378,6 +423,11 @@
     "id": "louis_gurlitt",
     "name": "Луи Гурлитт",
     "path": "records/louis_gurlitt.json"
+  },
+  {
+    "id": "louis_jean_desprez",
+    "name": "Луи Жан Депре",
+    "path": "records/louis_jean_desprez.json"
   },
   {
     "id": "louise_abbema",
@@ -448,55 +498,5 @@
     "id": "ludvig_karsten",
     "name": "Людвиг Карстен",
     "path": "records/ludvig_karsten.json"
-  },
-  {
-    "id": "ludvig_find",
-    "name": "Людвиг Финн",
-    "path": "records/ludvig_find.json"
-  },
-  {
-    "id": "ludek_marold",
-    "name": "Людек Маролд",
-    "path": "records/ludek_marold.json"
-  },
-  {
-    "id": "ludovico_carracci",
-    "name": "Людовико Карраччи",
-    "path": "records/ludovico_carracci.json"
-  },
-  {
-    "id": "ludovico_mazzolino",
-    "name": "Людовико Маццолино",
-    "path": "records/ludovico_mazzolino.json"
-  },
-  {
-    "id": "ludolf_bakhuizen",
-    "name": "Людолф Бакхёйзен",
-    "path": "records/ludolf_bakhuizen.json"
-  },
-  {
-    "id": "ludolf_de_jongh",
-    "name": "Людолф де Йонг",
-    "path": "records/ludolf_de_jongh.json"
-  },
-  {
-    "id": "lucy_madox_brown",
-    "name": "Люси Мэдокс Браун",
-    "path": "records/lucy_madox_brown.json"
-  },
-  {
-    "id": "freud",
-    "name": "Люсьен Фрейд",
-    "path": "records/freud.json"
-  },
-  {
-    "id": "ma_yuan",
-    "name": "Ма Юань",
-    "path": "records/ma_yuan.json"
-  },
-  {
-    "id": "magnus_von_wright",
-    "name": "Магнус фон Вригт",
-    "path": "records/magnus_von_wright.json"
   }
 ]

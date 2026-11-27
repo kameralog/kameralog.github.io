@@ -1,0 +1,43 @@
+{
+  "id": "gustaf_lundberg",
+  "name": "Густаф Лундберг",
+  "latin": "Gustaf Lundberg",
+  "life": "1695–1786",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Густаф Лундберг (1695–1786). Опорная работа: «Граф Карл Густаф Тессин», 1761; пастель на бумаге, 64 × 52 см, NMB 126."
+    ],
+    "technique": [
+      "«Граф Карл Густаф Тессин», 1761; пастель на бумаге, 64 × 52 см, NMB 126"
+    ],
+    "innovation": "Сравнить пастель с масляной копией Якоба Бьёрка и отдельным портретом Тессина работы Олофа Арениуса. Не смешивать три самостоятельные музейные записи.",
+    "caution": "NMB 126 — пастель Лундберга, не её масляная копия Якоба Бьёрка и не отдельный портрет Тессина Олофа Арениуса.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/24067/"
+    },
+    {
+      "title": "Паспорт репродукции: Hans Thorwid / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Count_Carl_Gustaf_Tessin._Pendant_to_NMB_127_(Gustaf_Lundberg)_-_Nationalmuseum_-_24067.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52119033",
+      "title": "Граф Карл Густаф Тессин",
+      "date": "1761",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/24067/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

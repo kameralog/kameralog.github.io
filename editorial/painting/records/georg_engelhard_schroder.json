@@ -1,0 +1,43 @@
+{
+  "id": "georg_engelhard_schroder",
+  "name": "Георг Энгельхард Шрёдер",
+  "latin": "Georg Engelhard Schröder",
+  "life": "1684–1750",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Георг Энгельхард Шрёдер (1684–1750). Опорная работа: «Ульрика Элеонора Младшая, королева Швеции», дата не указана; холст, масло, 240 × 159 см, NMGrh 1359."
+    ],
+    "technique": [
+      "«Ульрика Элеонора Младшая, королева Швеции», дата не указана; холст, масло, 240 × 159 см, NMGrh 1359"
+    ],
+    "innovation": "Не путать Ульрику Элеонору с Ловисой Ульрикой. Сравнить способы построения женского парадного портрета на двух полотнах близкого размера.",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/16028/"
+    },
+    {
+      "title": "Паспорт репродукции: Erik Cornelius / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Ulrika_Eleonora_d.y.,_1688-1741,_drottning_av_Sverige_(Georg_Engelhard_Schr%C3%B6der)_-_Nationalmuseum_-_16028.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52132952",
+      "title": "Ульрика Элеонора Младшая, королева Швеции",
+      "date": "дата не указана",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/16028/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

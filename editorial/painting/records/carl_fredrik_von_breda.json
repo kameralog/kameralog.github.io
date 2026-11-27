@@ -1,0 +1,43 @@
+{
+  "id": "carl_fredrik_von_breda",
+  "name": "Карл Фредрик фон Бреда",
+  "latin": "Carl Fredrik von Breda",
+  "life": "1759–1818",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Карл Фредрик фон Бреда (1759–1818). Опорная работа: «Отец художника», подписано 1785; холст, масло, 74 × 60 см, NM 940."
+    ],
+    "technique": [
+      "«Отец художника», подписано 1785; холст, масло, 74 × 60 см, NM 940"
+    ],
+    "innovation": "Модель Лукаса фон Бреда музей датирует 1676–1752 годами: не описывать изображение как сеанс с натуры в 1785 году. Сопоставить камерный формат с парадными портретами выпуска.",
+    "caution": "1785 — дата подписи. Лукас фон Бреда умер в 1752 году; это не сеанс с натуры в 1785 году.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/17943/"
+    },
+    {
+      "title": "Паспорт репродукции: Cecilia Heisser / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Artist%27s_Father_(Carl_Fredrik_von_Breda)_-_Nationalmuseum_-_17943.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52111993",
+      "title": "Отец художника",
+      "date": "подписано 1785",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/17943/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

@@ -1,0 +1,43 @@
+{
+  "id": "ulrika_pasch",
+  "name": "Ульрика Фредрика Паш",
+  "latin": "Ulrica Fredrica Pasch",
+  "life": "1735–1796",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Ульрика Фредрика Паш (1735–1796). Опорная работа: «Адольф Людвиг Стьернельд», 1780; холст, масло, 78 × 64,5 см, NMGrh 3581."
+    ],
+    "technique": [
+      "«Адольф Людвиг Стьернельд», 1780; холст, масло, 78 × 64,5 см, NMGrh 3581"
+    ],
+    "innovation": "Сравнить этот портрет с двухметровой Ловисой Ульрикой Лоренса Паша Младшего: как меняются кадрирование и способ предъявить положение модели?",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/39470/"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Adolf_Ludvig_Stierneld_(Ulrica_Fredrica_Pasch)_-_Nationalmuseum_-_39470.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52120518",
+      "title": "Адольф Людвиг Стьернельд",
+      "date": "1780",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/39470/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

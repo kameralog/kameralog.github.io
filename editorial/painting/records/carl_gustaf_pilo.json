@@ -1,0 +1,43 @@
+{
+  "id": "carl_gustaf_pilo",
+  "name": "Карл Густав Пило",
+  "latin": "Carl Gustav Pilo",
+  "life": "1711–1793",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Карл Густав Пило (1711–1793). Опорная работа: «Фредерик V, король Дании», дата не указана; холст, масло, 84,5 × 67 см, NM 2258."
+    ],
+    "technique": [
+      "«Фредерик V, король Дании», дата не указана; холст, масло, 84,5 × 67 см, NM 2258"
+    ],
+    "innovation": "Отличать конкретный предмет NM 2258 от других портретов того же монарха. Какие элементы отсылают к рангу, а какие индивидуализируют модель?",
+    "caution": "NM 2258 — конкретный портрет Фредерика V, не любая версия с тем же названием.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/19318/"
+    },
+    {
+      "title": "Паспорт репродукции: Erik Cornelius / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Frederik_V,_King_of_Denmark_(Carl_Gustav_Pilo)_-_Nationalmuseum_-_19318.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52120572",
+      "title": "Фредерик V, король Дании",
+      "date": "дата не указана",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/19318/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

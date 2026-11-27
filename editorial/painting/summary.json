@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "sourceCommit": "23c9fb3d638a1b128530927e57a728be089a9f1f",
-  "artists": 1146,
-  "batches": 160,
+  "sourceCommit": "840a0b2c5e14daef6977a05f78f0d01ce082f4be",
+  "artists": 1166,
+  "batches": 161,
   "baselineArtists": 3,
-  "works": 1187,
+  "works": 1207,
   "researchDossiersGenerated": 0,
   "researchDossiersAvailable": 453
 }

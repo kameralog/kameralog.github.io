@@ -1,0 +1,43 @@
+{
+  "id": "jakob_bjorck",
+  "name": "Якоб Бьёрк",
+  "latin": "Jakob Björck",
+  "life": "1727–1793",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Якоб Бьёрк (1727–1793). Опорная работа: «Карл Густаф Тессин», 1761; холст, масло, 65 × 51 см, NMGrh 1036."
+    ],
+    "technique": [
+      "«Карл Густаф Тессин», 1761; холст, масло, 65 × 51 см, NMGrh 1036"
+    ],
+    "innovation": "Музей прямо называет предмет масляной копией ученика с портрета Лундберга. Что меняется при переходе с пастели на масляную живопись, если композиционный образец сохранён?",
+    "caution": "Якоб Бьёрк написал масляную копию с пастели Густафа Лундберга; это отдельная работа, NMGrh 1036.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/15706/"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum, NMGrh 1036",
+      "url": "https://commons.wikimedia.org/wiki/File:Carl_Gustaf_Tessin,_1695-1770,_greve_(Jakob_Bj%C3%B6rck)_-_Nationalmuseum_-_15706.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52115851",
+      "title": "Карл Густаф Тессин",
+      "date": "1761",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/15706/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

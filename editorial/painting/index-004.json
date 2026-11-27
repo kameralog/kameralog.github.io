@@ -1,5 +1,25 @@
 [
   {
+    "id": "shishkin",
+    "name": "Иван Шишкин",
+    "path": "records/shishkin.json"
+  },
+  {
+    "id": "bosch",
+    "name": "Иероним Босх",
+    "path": "records/bosch.json"
+  },
+  {
+    "id": "ike_taiga",
+    "name": "Икэ Тайга",
+    "path": "records/ike_taiga.json"
+  },
+  {
+    "id": "repin",
+    "name": "Илья Репин",
+    "path": "records/repin.json"
+  },
+  {
     "id": "imre_amos",
     "name": "Имре Амош",
     "path": "records/imre_amos.json"
@@ -330,6 +350,11 @@
     "path": "records/carl_wahlbom.json"
   },
   {
+    "id": "carl_gustaf_pilo",
+    "name": "Карл Густав Пило",
+    "path": "records/carl_gustaf_pilo.json"
+  },
+  {
     "id": "carl_gustaf_plagemann",
     "name": "Карл Густаф Плагеман",
     "path": "records/carl_gustaf_plagemann.json"
@@ -380,6 +405,11 @@
     "path": "records/karl_nordstrom.json"
   },
   {
+    "id": "carl_peter_mazer",
+    "name": "Карл Петер Мазер",
+    "path": "records/carl_peter_mazer.json"
+  },
+  {
     "id": "carl_skanberg",
     "name": "Карл Сконберг",
     "path": "records/carl_skanberg.json"
@@ -398,6 +428,11 @@
     "id": "carl_fredrik_kiorboe",
     "name": "Карл Фредрик Кьёрбу",
     "path": "records/carl_fredrik_kiorboe.json"
+  },
+  {
+    "id": "carl_fredrik_von_breda",
+    "name": "Карл Фредрик фон Бреда",
+    "path": "records/carl_fredrik_von_breda.json"
   },
   {
     "id": "carl_fredrik_hill",
@@ -463,40 +498,5 @@
     "id": "karoly_marko_the_elder",
     "name": "Карой Марко Старший",
     "path": "records/karoly_marko_the_elder.json"
-  },
-  {
-    "id": "karoly_patko",
-    "name": "Карой Патко",
-    "path": "records/karoly_patko.json"
-  },
-  {
-    "id": "karoly_ferenczy",
-    "name": "Карой Ференци",
-    "path": "records/karoly_ferenczy.json"
-  },
-  {
-    "id": "caroline_bardua",
-    "name": "Каролина Бардуа",
-    "path": "records/caroline_bardua.json"
-  },
-  {
-    "id": "carolino_da_viterbo",
-    "name": "Каролино да Витербо",
-    "path": "records/carolino_da_viterbo.json"
-  },
-  {
-    "id": "caspar_david_friedrich",
-    "name": "Каспар Давид Фридрих",
-    "path": "records/caspar_david_friedrich.json"
-  },
-  {
-    "id": "catharina_van_hemessen",
-    "name": "Катарина ван Хемессен",
-    "path": "records/catharina_van_hemessen.json"
-  },
-  {
-    "id": "caterino_veneziano",
-    "name": "Катерино Венециано",
-    "path": "records/caterino_veneziano.json"
   }
 ]

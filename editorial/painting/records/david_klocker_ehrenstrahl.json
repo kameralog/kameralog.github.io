@@ -1,0 +1,43 @@
+{
+  "id": "david_klocker_ehrenstrahl",
+  "name": "Давид Клёкер Эренстраль",
+  "latin": "David Klöcker Ehrenstrahl",
+  "life": "1628–1698",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Давид Клёкер Эренстраль (1628–1698). Опорная работа: «Натюрморт с двумя тетеревами на фоне дощатой стены», 1672; холст, масло, 85 × 107 см, NMStrh 27."
+    ],
+    "technique": [
+      "«Натюрморт с двумя тетеревами на фоне дощатой стены», 1672; холст, масло, 85 × 107 см, NMStrh 27"
+    ],
+    "innovation": "На каких деталях держится иллюзия дощатой стены и прикреплённых к ней предметов?",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/113792/"
+    },
+    {
+      "title": "Паспорт репродукции: Erik Cornelius / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Stilleben_med_tv%C3%A5_orrtuppar_mot_en_br%C3%A4dv%C3%A4gg_(David_Kl%C3%B6cker_Ehrenstrahl)_-_Nationalmuseum_-_113792.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_64080164",
+      "title": "Натюрморт с двумя тетеревами на фоне дощатой стены",
+      "date": "1672",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/113792/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

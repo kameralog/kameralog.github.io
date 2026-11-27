@@ -1,5 +1,10 @@
 [
   {
+    "id": "willem_van_de_velde_the_younger",
+    "name": "Виллем ван де Велде Младший",
+    "path": "records/willem_van_de_velde_the_younger.json"
+  },
+  {
     "id": "willem_van_de_velde_the_elder",
     "name": "Виллем ван де Велде Старший",
     "path": "records/willem_van_de_velde_the_elder.json"
@@ -205,6 +210,11 @@
     "path": "records/georg_emil_libert.json"
   },
   {
+    "id": "georg_engelhard_schroder",
+    "name": "Георг Энгельхард Шрёдер",
+    "path": "records/georg_engelhard_schroder.json"
+  },
+  {
     "id": "gerard_david",
     "name": "Герард Давид",
     "path": "records/gerard_david.json"
@@ -325,6 +335,11 @@
     "path": "records/gustaf_wilhelm_palm.json"
   },
   {
+    "id": "gustaf_lundberg",
+    "name": "Густаф Лундберг",
+    "path": "records/gustaf_lundberg.json"
+  },
+  {
     "id": "gustaf_rydberg",
     "name": "Густаф Рюдберг",
     "path": "records/gustaf_rydberg.json"
@@ -358,6 +373,11 @@
     "id": "david_de_coninck",
     "name": "Давид де Конинк",
     "path": "records/david_de_coninck.json"
+  },
+  {
+    "id": "david_klocker_ehrenstrahl",
+    "name": "Давид Клёкер Эренстраль",
+    "path": "records/david_klocker_ehrenstrahl.json"
   },
   {
     "id": "daniele_da_volterra",
@@ -478,25 +498,5 @@
     "id": "joanna_mary_wells",
     "name": "Джоанна Мэри Уэллс",
     "path": "records/joanna_mary_wells.json"
-  },
-  {
-    "id": "giovanna_garzoni",
-    "name": "Джованна Гарцони",
-    "path": "records/giovanna_garzoni.json"
-  },
-  {
-    "id": "giovanni_ambrogio_de_predis",
-    "name": "Джованни Амброджо де Предис",
-    "path": "records/giovanni_ambrogio_de_predis.json"
-  },
-  {
-    "id": "giovanni_andrea_de_ferrari",
-    "name": "Джованни Андреа де Феррари",
-    "path": "records/giovanni_andrea_de_ferrari.json"
-  },
-  {
-    "id": "giovanni_antonio_boltraffio",
-    "name": "Джованни Антонио Больтраффио",
-    "path": "records/giovanni_antonio_boltraffio.json"
   }
 ]

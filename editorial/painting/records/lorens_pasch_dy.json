@@ -1,0 +1,43 @@
+{
+  "id": "lorens_pasch_dy",
+  "name": "Лоренс Паш Младший",
+  "latin": "Lorens Pasch the Younger",
+  "life": "1733–1805",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Лоренс Паш Младший (1733–1805). Опорная работа: «Вдовствующая королева Швеции Ловиса Ульрика», ок. 1775; холст, масло, 242 × 178 см, NM 3005."
+    ],
+    "technique": [
+      "«Вдовствующая королева Швеции Ловиса Ульрика», ок. 1775; холст, масло, 242 × 178 см, NM 3005"
+    ],
+    "innovation": "По музею, портрет заказала Екатерина II для галереи шведских фамильных портретов. Как поза и масштаб работают на дистанцию между зрителем и моделью?",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/20059/"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Dowager_Queen_Lovisa_Ulrika_of_Sweden_(Lorens_Pasch_d.y.)_-_Nationalmuseum_-_20059.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52113252",
+      "title": "Вдовствующая королева Швеции Ловиса Ульрика",
+      "date": "ок. 1775",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/20059/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

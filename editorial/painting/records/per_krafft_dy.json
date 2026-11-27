@@ -1,0 +1,43 @@
+{
+  "id": "per_krafft_dy",
+  "name": "Пер Краффт Младший",
+  "latin": "Per Krafft the Younger",
+  "life": "1777–1863",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Пер Краффт Младший (1777–1863). Опорная работа: «Штурм Лейпцига», подписано 1818; холст, масло, 198 × 322 см, NM 4667."
+    ],
+    "technique": [
+      "«Штурм Лейпцига», подписано 1818; холст, масло, 198 × 322 см, NM 4667"
+    ],
+    "innovation": "Различать дату подписи и дату изображённого события. Какие группы фигур ведут взгляд через широкое многофигурное полотно?",
+    "caution": "Эта карточка показывает один музейный предмет. Другие работы с похожим сюжетом не относятся к этой репродукции.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/21717/"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:The_Storming_of_Leipzig_(Per_Krafft_d.y.)_-_Nationalmuseum_-_21717.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52117473",
+      "title": "Штурм Лейпцига",
+      "date": "подписано 1818",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/21717/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

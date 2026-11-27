@@ -1,0 +1,47 @@
+{
+  "id": "lorens_pasch_da",
+  "name": "Лоренс Паш Старший",
+  "latin": "Lorens Pasch the Elder",
+  "life": "1702–1766",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Лоренс Паш Старший (1702–1766). Опорная работа: «Арвид Бернхард Хурн аф Экебюхольм», дата не указана, 131 × 110 см, NMGrh 1029."
+    ],
+    "technique": [
+      "«Арвид Бернхард Хурн аф Экебюхольм», дата не указана, 131 × 110 см, NMGrh 1029"
+    ],
+    "innovation": "Это копия по Георгу Энгельхарду Шрёдеру. Отличать Паша Старшего от Паша Младшего и не приписывать первому изобретение композиции.",
+    "caution": "NMGrh 1029 — работа Лоренса Паша Старшего по оригиналу Георга Энгельхарда Шрёдера.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/15699/"
+    },
+    {
+      "title": "паспорт файла",
+      "url": "https://commons.wikimedia.org/wiki/File:Arvid_Bernard_Horn_af_Ekebyholm,_1664-1742_(Lorens_Pasch_d.%C3%A4.)_-_Nationalmuseum_-_15699.tif?uselang=fr"
+    },
+    {
+      "title": "Паспорт репродукции: Hans Thorwid / Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Arvid_Bernard_Horn_af_Ekebyholm,_1664-1742_(Lorens_Pasch_d.%C3%A4.)_-_Nationalmuseum_-_15699.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_52121573",
+      "title": "Арвид Бернхард Хурн аф Экебюхольм",
+      "date": "дата не указана",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/15699/"
+    }
+  ],
+  "pendingWorksCount": 0
+}

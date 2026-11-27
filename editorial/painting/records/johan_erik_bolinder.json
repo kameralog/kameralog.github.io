@@ -1,0 +1,47 @@
+{
+  "id": "johan_erik_bolinder",
+  "name": "Юхан Эрик Болиндер",
+  "latin": "Johan Erik Bolinder",
+  "life": "1768–1808",
+  "tag": "Швеция · живопись XVII–XIX веков",
+  "status": "unresearched",
+  "directions": [],
+  "synopsis": "",
+  "notes": "Импорт существующей карточки. Исследовательское досье ещё не подготовлено.",
+  "sourceFile": "games/painting/artists-batch-162.js",
+  "existing": {
+    "bio": [
+      "Юхан Эрик Болиндер (1768–1808). Опорная работа: «Густав IV Адольф, король Швеции», дата не указана; акварель и гуашь на слоновой кости, NMB 550."
+    ],
+    "technique": [
+      "«Густав IV Адольф, король Швеции», дата не указана; акварель и гуашь на слоновой кости, NMB 550"
+    ],
+    "innovation": "Как художник передаёт ранг модели в миниатюре?",
+    "caution": "NMB 550 — миниатюра Nationalmuseum, не другая версия из Финской национальной галереи.",
+    "editorialStatus": ""
+  },
+  "sources": [
+    {
+      "title": "Nationalmuseum",
+      "url": "https://collection.nationalmuseum.se/en/collection/item/24490/"
+    },
+    {
+      "title": "страница, перечисляющая файл 24490",
+      "url": "https://commons.wikimedia.org/wiki/Category:Works_by_Johan_Erik_Bolinder"
+    },
+    {
+      "title": "Паспорт репродукции: Nationalmuseum",
+      "url": "https://commons.wikimedia.org/wiki/File:Gustav_IV_Adolf_(Johan_Erik_Bolinder)_-_Nationalmuseum_-_24490.tif"
+    }
+  ],
+  "works": [
+    {
+      "key": "painting162_commons_64091353",
+      "title": "Густав IV Адольф, король Швеции",
+      "date": "дата не указана",
+      "museum": "Nationalmuseum, Стокгольм",
+      "source": "https://collection.nationalmuseum.se/en/collection/item/24490/"
+    }
+  ],
+  "pendingWorksCount": 0
+}
